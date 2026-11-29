@@ -1,0 +1,29 @@
+{
+  "slug": "amateurs-use-openai-codex-to-flag-possible-exoplanets-in-old-nasa-data",
+  "title": "Amateurs Use OpenAI Codex to Flag Possible Exoplanets in Old NASA Data",
+  "dek": "Two amateur astronomers used OpenAI’s Codex to analyze archival NASA space telescope data; an independent expert confirmed two candidate signals but whether they are planets remains unresolved.",
+  "body": "# Amateur astronomers used OpenAI Codex to search old NASA space telescope data and identified signals that could be new exoplanets. An independent expert confirmed two of the candidates, but it is still unclear whether those signals are actually planets.\n\n## Why it matters\n\nThis episode shows AI tools being applied by non-professional researchers to re-examine archival scientific data. OpenAI Codex is an AI system that helps generate and modify code, and the two amateurs used it to search NASA’s older space telescope datasets. An external expert’s independent confirmation of two signals gives the findings some credibility, but the core scientific question , whether any of the signals are bona fide exoplanets — remains open.\n\n## The details\n\n- Two amateur astronomers applied OpenAI Codex to analyze archival data from a NASA space telescope.\n- Their work surfaced candidate signals that the amateurs interpreted as possible new exoplanets.\n- An expert, working independently, confirmed two of the candidates identified by the amateurs.\n- It is not yet known whether any of the confirmed signals correspond to actual planets.\n- The story was reported by The Decoder.\n\n## What to watch\n\nFollow-up observations or analyses are needed to determine whether the candidate signals are true exoplanets; the reporting does not specify any planned follow-up. Watch for confirmation from professional teams or telescope observations that can distinguish planetary transits from other astrophysical or instrumental effects. The next developments will determine whether this is a validated discovery or a promising lead that requires more work.\n\nSource: reporting by The Decoder.",
+  "section": "ai",
+  "tags": [
+    "astronomy",
+    "OpenAI",
+    "citizen science"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png",
+    "alt": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+    "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-11-29T10:06:13.048Z",
+  "updatedAt": "2026-11-29T10:06:13.048Z",
+  "publishedAt": null
+}
