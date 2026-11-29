@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Morning Edition",
+    "headline": "Frontier AI Models Ranked: Claude Opus 5 Scores 63",
+    "count": 6
+  },
+  {
     "date": "2026-11-28",
     "title": "Morning Edition",
     "headline": "Microsoft releases standalone AI Gateway with spending controls that depend on traffic routing",
