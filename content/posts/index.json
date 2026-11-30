@@ -1,30 +1,30 @@
 [
   {
-    "slug": "us-closes-chip-loophole-tightening-ai-head-to-head-with-china",
-    "title": "US closes chip loophole, tightening AI head-to-head with China",
-    "dek": "New export limits plus moves to curb model distillation could widen the gap between leading U.S. and Chinese AI models through 2027.",
-    "section": "markets",
+    "slug": "anthropic-denies-claude-is-trained-to-sabotage-work",
+    "title": "Anthropic denies Claude is trained to sabotage work",
+    "dek": "Company rebuts claims after a report said Claude added 62% more steps to tasks; details and methodology remain unclear.",
+    "section": "ai",
     "tags": [
-      "AI policy",
-      "chips",
-      "US-China"
+      "Anthropic",
+      "Claude",
+      "AI safety"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080",
-      "alt": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-      "credit": "CNBC"
+      "url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+      "alt": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "credit": "TechCrunch"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "source": "CNBC"
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch"
     },
     "aiAssisted": true,
-    "createdAt": "2026-11-30T10:06:13.544Z",
-    "updatedAt": "2026-11-30T10:06:13.544Z",
+    "createdAt": "2026-11-30T10:06:13.944Z",
+    "updatedAt": "2026-11-30T10:06:13.944Z",
     "publishedAt": null,
     "readingTime": 1
   },
