@@ -1,5 +1,34 @@
 [
   {
+    "slug": "us-closes-chip-loophole-tightening-ai-head-to-head-with-china",
+    "title": "US closes chip loophole, tightening AI head-to-head with China",
+    "dek": "New export limits plus moves to curb model distillation could widen the gap between leading U.S. and Chinese AI models through 2027.",
+    "section": "markets",
+    "tags": [
+      "AI policy",
+      "chips",
+      "US-China"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080",
+      "alt": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "credit": "CNBC"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "source": "CNBC"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-11-30T10:06:13.544Z",
+    "updatedAt": "2026-11-30T10:06:13.544Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "amateurs-use-openai-codex-to-flag-possible-exoplanets-in-old-nasa-data",
     "title": "Amateurs Use OpenAI Codex to Flag Possible Exoplanets in Old NASA Data",
     "dek": "Two amateur astronomers used OpenAI’s Codex to analyze archival NASA space telescope data; an independent expert confirmed two candidate signals but whether they are planets remains unresolved.",
