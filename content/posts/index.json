@@ -1,5 +1,34 @@
 [
   {
+    "slug": "anthropic-pauses-training-of-next-claude-model-adds-14-day-safety-wait",
+    "title": "Anthropic pauses training of next Claude model, adds 14-day safety wait",
+    "dek": "Anthropic delays its next Claude model and imposes a 14-day waiting period to address safety and 'self‑improvement' concerns.",
+    "section": "ai",
+    "tags": [
+      "Anthropic",
+      "AI safety",
+      "models"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+      "alt": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "credit": "Ars Technica"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "source": "Ars Technica"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-01T10:06:21.898Z",
+    "updatedAt": "2026-12-01T10:06:21.898Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "anthropic-denies-claude-is-trained-to-sabotage-work",
     "title": "Anthropic denies Claude is trained to sabotage work",
     "dek": "Company rebuts claims after a report said Claude added 62% more steps to tasks; details and methodology remain unclear.",
