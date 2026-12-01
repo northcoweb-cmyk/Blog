@@ -1,30 +1,30 @@
 [
   {
-    "slug": "anthropic-pauses-training-of-next-claude-model-adds-14-day-safety-wait",
-    "title": "Anthropic pauses training of next Claude model, adds 14-day safety wait",
-    "dek": "Anthropic delays its next Claude model and imposes a 14-day waiting period to address safety and 'self‑improvement' concerns.",
-    "section": "ai",
+    "slug": "anthropic-flags-theoretical-weakness-in-two-u-s-post-quantum-crypto-standards",
+    "title": "Anthropic flags theoretical weakness in two U.S. post‑quantum crypto standards",
+    "dek": "Anthropic’s AI-driven research found a quantum-computing shortcut in math underpinning two standards but says there is no immediate threat.",
+    "section": "markets",
     "tags": [
-      "Anthropic",
-      "AI safety",
-      "models"
+      "cryptography",
+      "quantum computing",
+      "security"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
-      "alt": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "credit": "Ars Technica"
+      "url": "https://image.cnbcfm.com/api/v1/image/102699258-GettyImages-551986589.jpg?v=1716403158&w=1920&h=1080",
+      "alt": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "credit": "CNBC"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "source": "Ars Technica"
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "source": "CNBC"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-01T10:06:21.898Z",
-    "updatedAt": "2026-12-01T10:06:21.898Z",
+    "createdAt": "2026-12-01T10:06:22.370Z",
+    "updatedAt": "2026-12-01T10:06:22.370Z",
     "publishedAt": null,
     "readingTime": 1
   },
