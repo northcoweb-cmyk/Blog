@@ -1,5 +1,34 @@
 [
   {
+    "slug": "nvidia-s-jensen-huang-spends-nine-plus-hours-testifying-to-house-lawmakers",
+    "title": "Nvidia’s Jensen Huang spends nine-plus hours testifying to House lawmakers",
+    "dek": "Huang faced more than nine hours of questioning Tuesday as he sought to address national security concerns that have surrounded him and Nvidia over the past month.",
+    "section": "policy",
+    "tags": [
+      "Nvidia",
+      "Congress",
+      "AI policy"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120126gn05_w.jpg?w=900",
+      "alt": "Nvidia’s Huang faces the music on Capitol Hill",
+      "credit": "The Hill"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Nvidia’s Huang faces the music on Capitol Hill",
+      "url": "https://thehill.com/policy/technology/6252497-nvidia-ceo-jensen-huang-house-briefing/",
+      "source": "The Hill"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-02T10:06:11.495Z",
+    "updatedAt": "2026-12-02T10:06:11.495Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "anthropic-flags-theoretical-weakness-in-two-u-s-post-quantum-crypto-standards",
     "title": "Anthropic flags theoretical weakness in two U.S. post‑quantum crypto standards",
     "dek": "Anthropic’s AI-driven research found a quantum-computing shortcut in math underpinning two standards but says there is no immediate threat.",
