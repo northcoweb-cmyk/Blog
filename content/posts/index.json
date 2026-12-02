@@ -1,30 +1,30 @@
 [
   {
-    "slug": "nvidia-s-jensen-huang-spends-nine-plus-hours-testifying-to-house-lawmakers",
-    "title": "Nvidia’s Jensen Huang spends nine-plus hours testifying to House lawmakers",
-    "dek": "Huang faced more than nine hours of questioning Tuesday as he sought to address national security concerns that have surrounded him and Nvidia over the past month.",
-    "section": "policy",
+    "slug": "openai-adds-cyber-defense-models-to-aws-bedrock",
+    "title": "OpenAI adds cyber‑defense models to AWS Bedrock",
+    "dek": "OpenAI expands its partnership with Amazon to host security models on Bedrock and offers credits to some customers.",
+    "section": "mainstreet",
     "tags": [
-      "Nvidia",
-      "Congress",
-      "AI policy"
+      "OpenAI",
+      "AWS",
+      "cybersecurity"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120126gn05_w.jpg?w=900",
-      "alt": "Nvidia’s Huang faces the music on Capitol Hill",
-      "credit": "The Hill"
+      "url": "https://media.smallbiztrends.com/2026/12/news-article-openai-brings-cyber-defense-models-to-aws-bedrock-in-expanded-partnership-100x100.jpg",
+      "alt": "OpenAI brings cyber defense models to AWS Bedrock in expanded partnership",
+      "credit": "Small Business Trends"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Nvidia’s Huang faces the music on Capitol Hill",
-      "url": "https://thehill.com/policy/technology/6252497-nvidia-ceo-jensen-huang-house-briefing/",
-      "source": "The Hill"
+      "title": "OpenAI brings cyber defense models to AWS Bedrock in expanded partnership",
+      "url": "https://smallbiztrends.com/openai-brings-cyber-defense-models-to-aws-bedrock-in-expanded-partnership/",
+      "source": "Small Business Trends"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-02T10:06:11.495Z",
-    "updatedAt": "2026-12-02T10:06:11.495Z",
+    "createdAt": "2026-12-02T10:06:13.416Z",
+    "updatedAt": "2026-12-02T10:06:13.416Z",
     "publishedAt": null,
     "readingTime": 1
   },

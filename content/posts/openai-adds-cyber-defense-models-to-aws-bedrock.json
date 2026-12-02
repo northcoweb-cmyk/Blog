@@ -1,0 +1,29 @@
+{
+  "slug": "openai-adds-cyber-defense-models-to-aws-bedrock",
+  "title": "OpenAI adds cyber‑defense models to AWS Bedrock",
+  "dek": "OpenAI expands its partnership with Amazon to host security models on Bedrock and offers credits to some customers.",
+  "body": "OpenAI is bringing cybersecurity models to AWS Bedrock as part of an expanded partnership announced at AWS re:Invent, enabling businesses to assess vulnerabilities, prioritize fixes and test patches; OpenAI says some eligible customers will receive credits.\n\n## Why it matters\n\nThe move puts OpenAI’s security models directly on AWS’s managed model service, making those capabilities available where many enterprises already run cloud workloads. That matters for customers who need tools to find and validate security issues, because the models are explicitly aimed at vulnerability assessment, prioritization and patch testing. The announcement also includes credits for some eligible customers, which could affect adoption pace.\n\n## The details\n\n- What happened: OpenAI is making cybersecurity models available on AWS Bedrock, per reporting by Small Business Trends and OpenAI’s re:Invent announcement.\n- Purpose: The models are intended to help businesses assess vulnerabilities, prioritize fixes and test patches.\n- Availability: The models will be offered via AWS Bedrock. Small Business Trends reports credits will be available to some eligible customers.\n- Context: OpenAI described this as an expansion of its partnership with AWS at the re:Invent conference.\n\n## What to watch\n\nOpen questions remain about rollout specifics: Small Business Trends and OpenAI’s announcement do not disclose detailed pricing, exact eligibility criteria for the credits, nor a full rollout timeline. Monitor further announcements from OpenAI and AWS for those operational details and for information on which enterprise customers get early access. Also watch whether third‑party security vendors alter their cloud offerings in response to models hosted on Bedrock.\n\nSource: reporting by Small Business Trends.",
+  "section": "mainstreet",
+  "tags": [
+    "OpenAI",
+    "AWS",
+    "cybersecurity"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://media.smallbiztrends.com/2026/12/news-article-openai-brings-cyber-defense-models-to-aws-bedrock-in-expanded-partnership-100x100.jpg",
+    "alt": "OpenAI brings cyber defense models to AWS Bedrock in expanded partnership",
+    "credit": "Small Business Trends"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "OpenAI brings cyber defense models to AWS Bedrock in expanded partnership",
+    "url": "https://smallbiztrends.com/openai-brings-cyber-defense-models-to-aws-bedrock-in-expanded-partnership/",
+    "source": "Small Business Trends"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-02T10:06:13.416Z",
+  "updatedAt": "2026-12-02T10:06:13.416Z",
+  "publishedAt": null
+}
