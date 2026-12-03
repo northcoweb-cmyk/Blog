@@ -1,5 +1,34 @@
 [
   {
+    "slug": "new-details-emerge-as-jensen-huang-testifies-to-congress",
+    "title": "New details emerge as Jensen Huang testifies to Congress",
+    "dek": "As Nvidia CEO Jensen Huang testifies this week, reporting reveals additional alleged entanglements tied to his return and an affair cited in a TechCrunch timeline.",
+    "section": "policy",
+    "tags": [
+      "Nvidia",
+      "Jensen Huang",
+      "Congress"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://media.wired.com/photos/6b105c7d70d2e875a96f97b3/master/pass/Damning-Allegations-Against-Jensen-Business-2307762019.jpg",
+      "alt": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "credit": "WIRED"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "source": "WIRED"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-03T10:06:24.127Z",
+    "updatedAt": "2026-12-03T10:06:24.127Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "openai-adds-cyber-defense-models-to-aws-bedrock",
     "title": "OpenAI adds cyber‑defense models to AWS Bedrock",
     "dek": "OpenAI expands its partnership with Amazon to host security models on Bedrock and offers credits to some customers.",
