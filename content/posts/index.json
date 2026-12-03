@@ -1,5 +1,34 @@
 [
   {
+    "slug": "openai-and-aws-expand-partnership-at-re-invent-to-push-enterprise-ai",
+    "title": "OpenAI and AWS expand partnership at re:Invent to push enterprise AI",
+    "dek": "OpenAI and Amazon Web Services say the tie-up will help enterprises strengthen cyber defenses and put AI into production.",
+    "section": "models",
+    "tags": [
+      "OpenAI",
+      "AWS",
+      "Enterprise AI"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+      "alt": "OpenAI and AWS expand partnership at re:Invent",
+      "credit": "OpenAI"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-03T10:06:27.415Z",
+    "updatedAt": "2026-12-03T10:06:27.415Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "new-details-emerge-as-jensen-huang-testifies-to-congress",
     "title": "New details emerge as Jensen Huang testifies to Congress",
     "dek": "As Nvidia CEO Jensen Huang testifies this week, reporting reveals additional alleged entanglements tied to his return and an affair cited in a TechCrunch timeline.",

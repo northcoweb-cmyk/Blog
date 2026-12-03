@@ -1,0 +1,29 @@
+{
+  "slug": "openai-and-aws-expand-partnership-at-re-invent-to-push-enterprise-ai",
+  "title": "OpenAI and AWS expand partnership at re:Invent to push enterprise AI",
+  "dek": "OpenAI and Amazon Web Services say the tie-up will help enterprises strengthen cyber defenses and put AI into production.",
+  "body": "OpenAI and Amazon Web Services announced at AWS re:Invent that they are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.\n\n## Why it matters\n\nEnterprises face two linked problems: defending against cyber threats and deploying AI models safely at scale. A deeper collaboration between OpenAI and AWS could shift where large customers run model training, inference, and security tooling , and that has direct consequences for cloud spend, vendor competition, and enterprise procurement.\n\nStronger commercial ties between the two companies also matter because AWS is a dominant cloud provider for many large firms. Any new integrations or services from OpenAI on AWS could accelerate customer adoption of generative AI capabilities in production environments and influence how enterprises prioritize vendor relationships and compliance work.\n\n## The details\n\n- OpenAI and AWS are expanding their partnership, announced at AWS re:Invent. This expansion is aimed at helping enterprises strengthen cyber defenses and bring AI into production.  \n- The announcement comes at a major AWS customer event, signaling a focus on enterprise customers and operational deployment.  \n- Other outlets report related AWS activity: NewsCord frames a parallel expansion between AWS and Anthropic for Claude inference inside customer data centers, and Beinsure reports AWS and Anthropic bringing Claude models to on-premises data centers. These items indicate multiple cloud-AI vendor ties are evolving simultaneously.\n- Specifics about product names, timelines, pricing, technical integrations, customer pilots, and regulatory or compliance details were not disclosed in OpenAI's announcement.\n\n## What to watch\n\nWatch for formal product announcements from OpenAI and AWS outlining exact integrations, deployment models, and security features — those will determine whether customers move workloads and how much revenue flows through AWS. Also watch customer case studies and pilot programs for evidence that the partnership changes procurement decisions or shortens time-to-production for enterprise AI projects.\n\nRegulators and CIOs will watch controls for data residency, access auditing, and vulnerability management as the partnership rolls out; OpenAI's announcement does not include those operational details yet.\n\nSource: reporting by OpenAI.",
+  "section": "models",
+  "tags": [
+    "OpenAI",
+    "AWS",
+    "Enterprise AI"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+    "alt": "OpenAI and AWS expand partnership at re:Invent",
+    "credit": "OpenAI"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "source": "OpenAI"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-03T10:06:27.415Z",
+  "updatedAt": "2026-12-03T10:06:27.415Z",
+  "publishedAt": null
+}
