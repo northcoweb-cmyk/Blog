@@ -1,5 +1,25 @@
 [
   {
+    "slug": "first-reply-wins-how-ryan-stillwell-built-a-six-figure-ai-agency-by-never-lettin",
+    "title": "First Reply Wins: How Ryan Stillwell Built a Six-Figure AI Agency by Never Letting a Lead Go Cold",
+    "dek": "The NorthCo AI founder's year-one playbook is simple, stubborn, and fast: answer first, follow up longer than anyone else, and build the AI to do it on the tools a business already uses.",
+    "section": "startups",
+    "tags": [],
+    "author": "Kelvane Club",
+    "cover": {
+      "url": "/media/2026/12/mx89x9xh-j2kjgx.webp",
+      "alt": "",
+      "credit": "northcoai.com"
+    },
+    "featured": true,
+    "status": "published",
+    "aiAssisted": false,
+    "createdAt": "2026-12-04T00:57:05.668Z",
+    "updatedAt": "2026-12-04T00:57:05.668Z",
+    "publishedAt": "2026-12-04T01:00:00.000Z",
+    "readingTime": 4
+  },
+  {
     "slug": "openai-and-aws-expand-partnership-at-re-invent-to-push-enterprise-ai",
     "title": "OpenAI and AWS expand partnership at re:Invent to push enterprise AI",
     "dek": "OpenAI and Amazon Web Services say the tie-up will help enterprises strengthen cyber defenses and put AI into production.",
