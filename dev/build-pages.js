@@ -88,7 +88,7 @@ const pages = {
     script: 'post',
     extraHead: '<!--POST_META-->',
     main: `<!--POST_JSON-->
-<main id="main"><div class="wrap"><article class="article" id="post"><!--POST_BODY--></article><section id="more" style="margin-top:56px"></section></div></main>`,
+<main id="main"><div class="wrap"><article class="article post-v2" id="post"><!--POST_BODY--></article><section id="more" style="margin-top:56px"></section></div></main>`,
   },
   'search.html': {
     title: 'Search · Kelvane Club',

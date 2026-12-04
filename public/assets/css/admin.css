@@ -204,3 +204,5 @@ pre.code { background: var(--surface-2); border: 1px solid var(--line); border-r
 @media (display-mode: standalone) {
   .adm-side .foot a[target] { display: none; }
 }
+.del-btn { color: var(--down) !important; }
+.acts { flex-wrap: wrap; }

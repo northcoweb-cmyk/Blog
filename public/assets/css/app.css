@@ -2381,3 +2381,59 @@ mark { background: none; color: var(--brand); }
 .gloss .term h3 a { color: inherit; }
 .gloss .term h3 a { display: flex; align-items: center; min-height: 44px; margin: -10px 0; }
 .gloss .term:hover h3 a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ==========================================================================
+   Articles v2: magazine layout for Kelvane Club articles (and story pages).
+   ========================================================================== */
+.article.post-v2 { max-width: 1100px; }
+.post-head { max-width: 860px; margin: 0 auto; }
+.post-kicker { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 22px 0 16px; }
+.post-kicker .orig { font-family: var(--display); letter-spacing: 0.06em; text-transform: uppercase; font-size: 14px; color: var(--muted); }
+.post-v2 h1 { font-size: clamp(44px, 6.2vw, 88px); line-height: 0.9; margin: 0; text-wrap: balance; }
+.post-v2 h1.long { font-size: clamp(36px, 4.6vw, 64px); line-height: 0.94; }
+.post-v2 .post-head .dek { font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5; color: var(--ink-2); margin: 20px 0 0; max-width: 62ch; }
+.post-v2 .byline { margin-top: 28px; }
+.post-cover { max-width: 1100px; margin: 36px auto 0; }
+.post-cover .media { aspect-ratio: 16 / 9; border-radius: 20px; }
+.post-cover figcaption { max-width: 860px; margin: 12px auto 0; font-size: 13px; color: var(--muted); }
+.post-body { max-width: 700px; margin: 48px auto 0; }
+
+/* Reading type: generous size and spacing, a larger opening paragraph instead of a drop cap */
+.article .prose { font-size: 19px; line-height: 1.75; color: var(--ink-2); }
+.article .prose > * + * { margin-top: 0; }
+.article .prose p { margin: 0 0 1.3em; }
+.article .prose > p:first-child, .article .prose > p:first-of-type { font-size: 22px; line-height: 1.6; color: var(--ink); }
+.article .prose > p:first-child::first-letter, .article .prose > p:first-of-type::first-letter { float: none; font: inherit; color: inherit; margin: 0; padding: 0; line-height: inherit; }
+.article .prose h2 { font-size: clamp(30px, 3vw, 40px); line-height: 0.95; margin: 2.2em 0 0.7em; color: var(--ink); scroll-margin-top: 100px; }
+.article .prose h3 { font-size: 26px; margin: 1.8em 0 0.5em; color: var(--ink); }
+.article .prose strong { color: var(--ink); font-weight: 650; }
+.article .prose ul, .article .prose ol { margin: 0 0 1.3em; padding-left: 1.3em; }
+.article .prose li { margin: 0.4em 0; }
+.article .prose a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.article .prose blockquote:not(.pull) { margin: 1.6em 0; border-left: 3px solid var(--ink); padding: 2px 0 2px 22px; font-size: 21px; color: var(--ink); }
+.article .prose img, .article .prose .md-fig img { border-radius: 14px; }
+.article .prose figure { margin: 2em 0; }
+.article .prose figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+
+/* Pull quote */
+.article .prose blockquote.pull { margin: 2.2em 0; padding: 26px 0 24px; border: 0; border-top: 3px solid var(--ink); border-bottom: 1px solid var(--line); }
+.article .prose blockquote.pull p { font-family: var(--display); font-size: clamp(30px, 3.4vw, 46px); line-height: 0.98; text-transform: uppercase; color: var(--ink); margin: 0; }
+@media (min-width: 1000px) { .article .prose blockquote.pull { margin-left: -60px; margin-right: -60px; } }
+
+/* In this story */
+.toc { border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; margin: 0 0 40px; background: var(--surface); }
+.toc-t { font-family: var(--display); text-transform: uppercase; letter-spacing: 0.06em; font-size: 16px; margin-bottom: 10px; color: var(--ink); }
+.toc ol { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.toc a { display: flex; align-items: center; min-height: 36px; color: var(--ink-2); text-decoration: none; font-size: 15.5px; }
+.toc a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.post-end { display: flex; justify-content: center; margin: 44px 0 28px; }
+.post-end span { width: 10px; height: 10px; background: var(--ink); border-radius: 2px; }
+
+@media (max-width: 760px) {
+  .article .prose { font-size: 18px; }
+  .article .prose > p:first-of-type { font-size: 20px; }
+  .post-cover .media { border-radius: 14px; }
+  .post-body { margin-top: 32px; }
+}
+.post-cover { max-width: 980px; }
+.post-cover .media img { object-position: 50% 22%; }

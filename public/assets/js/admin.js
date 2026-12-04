@@ -201,10 +201,29 @@ function postsTable(posts) {
     .map((p) => {
       const scheduled = p.status === 'published' && Date.parse(p.publishedAt) > Date.now();
       return `<tr><td class="ttl"><a href="#/edit/${encodeURIComponent(p.slug)}">${esc(p.title)}</a><small>${esc(p.author)}${p.aiAssisted ? ' · AI-assisted' : ''}</small></td><td class="hide-sm">${esc(sectionById(p.section).name)}</td><td><span class="status ${scheduled ? 'scheduled' : p.status}">${scheduled ? 'Scheduled' : p.status}</span></td><td class="hide-sm" style="color:var(--muted)">${timeAgo(p.updatedAt)}</td>
-      <td><div class="acts"><a class="btn btn-sm" href="#/edit/${encodeURIComponent(p.slug)}">Edit</a>${p.status === 'published' ? `<a class="btn btn-sm btn-ghost" href="/p/${encodeURIComponent(p.slug)}" target="_blank">View</a>` : ''}</div></td></tr>`;
+      <td><div class="acts"><a class="btn btn-sm" href="#/edit/${encodeURIComponent(p.slug)}">Edit</a>${p.status === 'published' ? `<a class="btn btn-sm btn-ghost" href="/p/${encodeURIComponent(p.slug)}" target="_blank">View</a>` : ''}<button class="btn btn-sm btn-ghost del-btn" data-del="${esc(p.slug)}" data-title="${esc(p.title)}" aria-label="Delete ${esc(p.title)}">Delete</button></div></td></tr>`;
     })
     .join('')}</tbody></table>`;
 }
+
+// Delete buttons in any article list (Articles page and the dashboard).
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-del]');
+  if (!b) return;
+  if (!confirm(`Delete “${b.dataset.title}”?\n\nIt disappears from the site right away. (A copy stays in your GitHub history.)`)) return;
+  b.disabled = true;
+  b.textContent = 'Deleting…';
+  try {
+    await api(`/api/admin/posts?slug=${encodeURIComponent(b.dataset.del)}`, { method: 'DELETE' });
+    b.closest('tr')?.remove();
+    statusCache = null;
+    toast('Article deleted');
+  } catch (err) {
+    toast(err.message);
+    b.disabled = false;
+    b.textContent = 'Delete';
+  }
+});
 
 async function postsView(view) {
   setHeader('Articles', `<a class="btn btn-brand btn-sm" href="#/new">${I.pen} New article</a>`);
@@ -246,6 +265,7 @@ async function editor(view, slug) {
         <div class="preview-pane" id="prev"><div class="prose"></div></div>
       </div>
       <div class="meta" id="wc"></div>
+      <div class="meta" style="opacity:.8">Tip: paste your article as-is. A short line on its own (like “The leak nobody sees”) becomes a section heading, quotes get styled, and a pull quote is added automatically. Check it with Preview.</div>
     </div>
     <div class="side">
       <div class="panel panel-pad" style="display:grid;gap:14px">
