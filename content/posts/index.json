@@ -1,5 +1,35 @@
 [
   {
+    "slug": "report-global-economy-to-add-89-million-jobs-by-2032-as-ai-reshapes-work",
+    "title": "Report: Global economy to add 89 million jobs by 2032 as AI reshapes work",
+    "dek": "CNBC says 89 million net new jobs will appear by 2032 while AI reshapes millions of roles and 64% of workers may need training.",
+    "section": "markets",
+    "tags": [
+      "jobs",
+      "AI",
+      "workforce",
+      "economy"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://image.cnbcfm.com/api/v1/image/108256390-1769185145192-gettyimages-2256907598-davos_2026-01-18_1.jpeg?v=1782495399&w=1920&h=1080",
+      "alt": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "credit": "CNBC"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "source": "CNBC"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-04T10:06:17.638Z",
+    "updatedAt": "2026-12-04T10:06:17.638Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "first-reply-wins-how-ryan-stillwell-built-a-six-figure-ai-agency-by-never-lettin",
     "title": "First Reply Wins: How Ryan Stillwell Built a Six-Figure AI Agency by Never Letting a Lead Go Cold",
     "dek": "The NorthCo AI founder's year-one playbook is simple, stubborn, and fast: answer first, follow up longer than anyone else, and build the AI to do it on the tools a business already uses.",
