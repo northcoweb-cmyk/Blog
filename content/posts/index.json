@@ -1,30 +1,30 @@
 [
   {
-    "slug": "jensen-huang-s-capitol-testimony-fails-to-placate-lawmakers",
-    "title": "Jensen Huang’s Capitol testimony fails to placate lawmakers",
-    "dek": "Nvidia CEO Jensen Huang spent a week answering congressional questions in private and public sessions that critics say worsened the company’s problems.",
+    "slug": "sen-cruz-defends-nvidia-ceo-jensen-huang-after-senate-testimony",
+    "title": "Sen. Cruz Defends Nvidia CEO Jensen Huang After Senate Testimony",
+    "dek": "Sen. Ted Cruz publicly backs Jensen Huang on his podcast, breaking with other senators after Huang’s Senate appearance.",
     "section": "policy",
     "tags": [
-      "Nvidia",
-      "Congress",
-      "AI"
+      "politics",
+      "ai",
+      "nvidia"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "alt": "Jensen Huang’s testimony does not compute",
-      "credit": "The Verge"
+      "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26300060686101-e1794355467859.jpg?w=900",
+      "alt": "Cruz defends Huang, breaking with Senate colleagues",
+      "credit": "The Hill"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Jensen Huang’s testimony does not compute",
-      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-      "source": "The Verge"
+      "title": "Cruz defends Huang, breaking with Senate colleagues",
+      "url": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
+      "source": "The Hill"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-05T10:06:08.910Z",
-    "updatedAt": "2026-12-05T10:06:08.910Z",
+    "createdAt": "2026-12-05T10:06:09.940Z",
+    "updatedAt": "2026-12-05T10:06:09.940Z",
     "publishedAt": null,
     "readingTime": 1
   },
