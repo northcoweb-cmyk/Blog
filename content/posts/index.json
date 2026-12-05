@@ -1,5 +1,34 @@
 [
   {
+    "slug": "jensen-huang-s-capitol-testimony-fails-to-placate-lawmakers",
+    "title": "Jensen Huang’s Capitol testimony fails to placate lawmakers",
+    "dek": "Nvidia CEO Jensen Huang spent a week answering congressional questions in private and public sessions that critics say worsened the company’s problems.",
+    "section": "policy",
+    "tags": [
+      "Nvidia",
+      "Congress",
+      "AI"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "alt": "Jensen Huang’s testimony does not compute",
+      "credit": "The Verge"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Jensen Huang’s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "source": "The Verge"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-05T10:06:08.910Z",
+    "updatedAt": "2026-12-05T10:06:08.910Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "neocloud-shares-fall-after-wsj-openai-misses-internal-q4-revenue-targets",
     "title": "Neocloud shares fall after WSJ: OpenAI misses internal Q4 revenue targets",
     "dek": "A Wall Street Journal report that OpenAI is behind on fourth-quarter revenue targets rattles markets and raises questions about a possible 2027 IPO.",
