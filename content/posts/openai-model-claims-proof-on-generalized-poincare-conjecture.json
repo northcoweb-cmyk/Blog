@@ -1,0 +1,29 @@
+{
+  "slug": "openai-model-claims-proof-on-generalized-poincare-conjecture",
+  "title": "OpenAI model claims proof on generalized Poincaré conjecture",
+  "dek": "An OpenAI model reportedly produced a disproof of a Millennium Prize Problem; one approach has been formalized in Lean and an Anthropic researcher found similar results.",
+  "body": "An OpenAI model has reportedly produced a proof that would disprove the generalized Poincaré conjecture, a question that is part of the set of Millennium Prize Problems. If the claim holds, it would close a long-running chapter in mathematics and touch the prize associated with those problems.\n\n## Why it matters\n\nThe generalized Poincaré conjecture is tied to the Millennium Prize Problems, which carry a monetary prize for resolved cases. A valid proof or disproof would be a major result for mathematicians and the formal-verification community, since one line of the reported work has already been encoded and checked in the proof assistant Lean — a system that verifies mathematical proofs in a formal language.\n\nThe report also highlights competition between AI research teams: an Anthropic researcher, Levent Alpöge, appears to have reached similar results independently. That suggests multiple labs are producing claims at the frontier of automated reasoning, which will influence how researchers, universities and verification projects allocate attention and resources.\n\n## The details\n\n- An OpenAI AI model reportedly produced a proof that would disprove the generalized Poincaré conjecture, according to The Decoder.\n- The generalized Poincaré conjecture is one of the Millennium Prize Problems; successful resolution of any of those problems is associated with a monetary prize.\n- One approach from the OpenAI model's work has been verified in Lean, the formal proof language and proof assistant.\n- Levent Alpöge, an Anthropic researcher, appears to have reached similar results independently, as reported by The Decoder.\n- The Decoder is the source reporting these developments.\n\n## What to watch\n\nExternal verification will determine whether the reported proof stands; formal verification in Lean covers part of the work but does not by itself confirm the full claim. Expect scrutiny from the mathematics community and further attempts to reproduce the result in formal systems and traditional peer review.\n\nSource: reporting by The Decoder.",
+  "section": "research",
+  "tags": [
+    "AI",
+    "mathematics",
+    "formal-verification"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png",
+    "alt": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-06T10:06:09.498Z",
+  "updatedAt": "2026-12-06T10:06:09.498Z",
+  "publishedAt": null
+}

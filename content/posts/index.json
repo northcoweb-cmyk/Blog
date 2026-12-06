@@ -1,30 +1,30 @@
 [
   {
-    "slug": "anthropic-pledges-5m-for-independent-ai-wellbeing-research",
-    "title": "Anthropic Pledges $5M for Independent AI Wellbeing Research",
-    "dek": "Anthropic is funding open-source evaluations intended to help small businesses assess chatbots before deployment.",
+    "slug": "openai-model-claims-proof-on-generalized-poincare-conjecture",
+    "title": "OpenAI model claims proof on generalized Poincaré conjecture",
+    "dek": "An OpenAI model reportedly produced a disproof of a Millennium Prize Problem; one approach has been formalized in Lean and an Anthropic researcher found similar results.",
     "section": "research",
     "tags": [
-      "Anthropic",
-      "AI safety",
-      "small business"
+      "AI",
+      "mathematics",
+      "formal-verification"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://media.smallbiztrends.com/2026/12/news-article-anthropic-launches-5-million-fund-for-independent-ai-wellbeing-research-100x100.jpg",
-      "alt": "Anthropic Launches $5 Million Fund for Independent AI Wellbeing Research",
-      "credit": "Small Business Trends"
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png",
+      "alt": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "credit": "The Decoder"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Anthropic Launches $5 Million Fund for Independent AI Wellbeing Research",
-      "url": "https://smallbiztrends.com/anthropic-launches-5-million-fund-for-independent-ai-wellbeing-research/",
-      "source": "Small Business Trends"
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "source": "The Decoder"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-06T10:06:08.569Z",
-    "updatedAt": "2026-12-06T10:06:08.569Z",
+    "createdAt": "2026-12-06T10:06:09.498Z",
+    "updatedAt": "2026-12-06T10:06:09.498Z",
     "publishedAt": null,
     "readingTime": 1
   },
