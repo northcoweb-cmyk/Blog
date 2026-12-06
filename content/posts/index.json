@@ -1,5 +1,34 @@
 [
   {
+    "slug": "anthropic-pledges-5m-for-independent-ai-wellbeing-research",
+    "title": "Anthropic Pledges $5M for Independent AI Wellbeing Research",
+    "dek": "Anthropic is funding open-source evaluations intended to help small businesses assess chatbots before deployment.",
+    "section": "research",
+    "tags": [
+      "Anthropic",
+      "AI safety",
+      "small business"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://media.smallbiztrends.com/2026/12/news-article-anthropic-launches-5-million-fund-for-independent-ai-wellbeing-research-100x100.jpg",
+      "alt": "Anthropic Launches $5 Million Fund for Independent AI Wellbeing Research",
+      "credit": "Small Business Trends"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Anthropic Launches $5 Million Fund for Independent AI Wellbeing Research",
+      "url": "https://smallbiztrends.com/anthropic-launches-5-million-fund-for-independent-ai-wellbeing-research/",
+      "source": "Small Business Trends"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-06T10:06:08.569Z",
+    "updatedAt": "2026-12-06T10:06:08.569Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "sen-cruz-defends-nvidia-ceo-jensen-huang-after-senate-testimony",
     "title": "Sen. Cruz Defends Nvidia CEO Jensen Huang After Senate Testimony",
     "dek": "Sen. Ted Cruz publicly backs Jensen Huang on his podcast, breaking with other senators after Huang’s Senate appearance.",

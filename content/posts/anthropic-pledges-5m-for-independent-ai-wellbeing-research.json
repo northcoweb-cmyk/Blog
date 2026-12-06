@@ -1,0 +1,29 @@
+{
+  "slug": "anthropic-pledges-5m-for-independent-ai-wellbeing-research",
+  "title": "Anthropic Pledges $5M for Independent AI Wellbeing Research",
+  "dek": "Anthropic is funding open-source evaluations intended to help small businesses assess chatbots before deployment.",
+  "body": "Anthropic is providing $5 million to fund independent research into AI wellbeing, with an emphasis on open-source evaluations that could help small businesses assess chatbots before deployment. The program aims to generate publicly available tests and tools that researchers and organizations can use to evaluate how AI systems affect human wellbeing.\n\n## Why it matters\n\nThe money is concrete: $5 million to support independent work on AI wellbeing. That matters for three reasons , customer risk, competitive positioning, and potential regulatory scrutiny. Small businesses deploying chatbots face reputational and operational risk if models produce harmful or misleading outputs, and open evaluations lower the bar to assess those risks.\n\nOpen-source evaluations also influence competition among AI providers by creating common benchmarks that buyers and auditors can use to compare systems. Regulators and policymakers monitor independent research as evidence of industry practices; publicly available evaluations can shape rulemaking and enforcement around AI harms and safety.\n\n## The details\n\n- Sponsor: Anthropic.\n- Amount: $5 million in funding for independent AI wellbeing research.\n- Output focus: open-source evaluations and tools to assess the wellbeing impacts of AI systems, including chatbots.\n- Target impact: help small businesses evaluate chatbots before deploying them.\n\nThe announcement centers on funding independent researchers to produce assessments that are freely available rather than proprietary tests controlled by vendors.\n\n## What to watch\n\nWatch for details on who receives grants, the selection criteria and the timeline for evaluation releases — those specifics are not available yet. Also watch for the content and format of the open-source evaluations: whether they are technical test suites, user studies, or checklists for businesses will shape how useful they are in practice.\n\nThe reach of these evaluations will depend on adoption by small businesses and whether other AI firms adopt similar transparency measures or competing benchmarks.\n\nSource: reporting by Small Business Trends.",
+  "section": "research",
+  "tags": [
+    "Anthropic",
+    "AI safety",
+    "small business"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://media.smallbiztrends.com/2026/12/news-article-anthropic-launches-5-million-fund-for-independent-ai-wellbeing-research-100x100.jpg",
+    "alt": "Anthropic Launches $5 Million Fund for Independent AI Wellbeing Research",
+    "credit": "Small Business Trends"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Anthropic Launches $5 Million Fund for Independent AI Wellbeing Research",
+    "url": "https://smallbiztrends.com/anthropic-launches-5-million-fund-for-independent-ai-wellbeing-research/",
+    "source": "Small Business Trends"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-06T10:06:08.569Z",
+  "updatedAt": "2026-12-06T10:06:08.569Z",
+  "publishedAt": null
+}
