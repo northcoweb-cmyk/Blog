@@ -1,32 +1,32 @@
 [
   {
-    "slug": "openai-and-anthropic-find-fundamental-flaws-in-internet-cryptography",
-    "title": "OpenAI and Anthropic Find Fundamental Flaws in Internet Cryptography",
-    "dek": "Both companies say the flaws are mathematical, have been reported to the U.S. government, and prompted a pause in public research sharing.",
+    "slug": "us-intelligence-seeks-curbs-on-ai-cryptography-research",
+    "title": "US intelligence seeks curbs on AI cryptography research",
+    "dek": "NSA and US government ask labs to pause work after Anthropic, OpenAI and Google report rapid progress on methods that could weaken encryption",
     "section": "research",
     "tags": [
+      "AI policy",
       "cryptography",
-      "OpenAI",
-      "Anthropic"
+      "national security"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "alt": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "credit": "The Verge"
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave.png",
+      "alt": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "credit": "The Decoder"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge"
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+      "source": "The Decoder"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-07T10:06:08.742Z",
-    "updatedAt": "2026-12-07T10:06:08.742Z",
+    "createdAt": "2026-12-07T10:06:09.503Z",
+    "updatedAt": "2026-12-07T10:06:09.503Z",
     "publishedAt": null,
-    "readingTime": 1
+    "readingTime": 2
   },
   {
     "slug": "openai-model-claims-proof-on-generalized-poincare-conjecture",
