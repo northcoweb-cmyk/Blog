@@ -1,5 +1,34 @@
 [
   {
+    "slug": "openai-and-anthropic-find-fundamental-flaws-in-internet-cryptography",
+    "title": "OpenAI and Anthropic Find Fundamental Flaws in Internet Cryptography",
+    "dek": "Both companies say the flaws are mathematical, have been reported to the U.S. government, and prompted a pause in public research sharing.",
+    "section": "research",
+    "tags": [
+      "cryptography",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "alt": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "credit": "The Verge"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-07T10:06:08.742Z",
+    "updatedAt": "2026-12-07T10:06:08.742Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "openai-model-claims-proof-on-generalized-poincare-conjecture",
     "title": "OpenAI model claims proof on generalized Poincaré conjecture",
     "dek": "An OpenAI model reportedly produced a disproof of a Millennium Prize Problem; one approach has been formalized in Lean and an Anthropic researcher found similar results.",

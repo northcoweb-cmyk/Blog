@@ -1,0 +1,29 @@
+{
+  "slug": "openai-and-anthropic-find-fundamental-flaws-in-internet-cryptography",
+  "title": "OpenAI and Anthropic Find Fundamental Flaws in Internet Cryptography",
+  "dek": "Both companies say the flaws are mathematical, have been reported to the U.S. government, and prompted a pause in public research sharing.",
+  "body": "OpenAI and Anthropic say they separately identified weaknesses in the cryptography that underpins internet security and immediately disclosed those findings to the U.S. government. Both firms describe the flaws as baked into the mathematics of current cryptographic systems, and the discoveries have already changed how they share research publicly.\n\n## Why it matters\n\nCryptographic algorithms protect everything from web sessions and email to banking and software updates. If the vulnerabilities are intrinsic to the math, they could require changes to widely used standards and impose costs for updating infrastructure, certificates, and devices. The companies involved are major AI firms whose work intersects with security research; their findings therefore carry weight for engineers, regulators and enterprises that rely on existing crypto.\n\n## The details\n\n- OpenAI and Anthropic released a joint statement saying each had separately identified weaknesses in internet cryptography.\n- The firms describe the flaws as baked into the mathematics of current cryptographic systems, not merely implementation mistakes.\n- Both companies say they immediately disclosed their findings to the U.S. government.\n- The statement acknowledges that OpenAI and Anthropic were the “frontier SI companies” referenced in prior context.\n- Coverage reports that the companies have stopped sharing cryptography research publicly because of internet security concerns.\n\n## What to watch\n\nWatch for technical disclosures or government advisories that specify which algorithms or parameter choices are affected; neither company has published those details publicly. Expect standards bodies and vendors to assess exposure and potential mitigations before any public rollouts; at the moment it isn’t clear which systems or products are vulnerable or how quickly patches might be required.\n\nSource: reporting by The Verge.",
+  "section": "research",
+  "tags": [
+    "cryptography",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "alt": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "credit": "The Verge"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-07T10:06:08.742Z",
+  "updatedAt": "2026-12-07T10:06:08.742Z",
+  "publishedAt": null
+}
