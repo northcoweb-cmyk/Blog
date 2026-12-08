@@ -1,5 +1,35 @@
 [
   {
+    "slug": "nvidia-racing-to-meet-sec-filing-deadline",
+    "title": "Nvidia racing to meet SEC filing deadline",
+    "dek": "Nvidia is scrambling to file a required SEC document; research firm Citrini says late filers tend to see their shares underperform afterward.",
+    "section": "policy",
+    "tags": [
+      "Nvidia",
+      "SEC",
+      "stocks",
+      "Citrini"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://images.mktw.net/im-97940848",
+      "alt": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+      "credit": "MarketWatch"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+      "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508",
+      "source": "MarketWatch"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-08T10:06:07.196Z",
+    "updatedAt": "2026-12-08T10:06:07.196Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "us-intelligence-seeks-curbs-on-ai-cryptography-research",
     "title": "US intelligence seeks curbs on AI cryptography research",
     "dek": "NSA and US government ask labs to pause work after Anthropic, OpenAI and Google report rapid progress on methods that could weaken encryption",
