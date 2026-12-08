@@ -1,0 +1,29 @@
+{
+  "slug": "ex-anthropic-researcher-launches-white-circle-to-change-ai-safety-testing",
+  "title": "Ex-Anthropic researcher launches White Circle to change AI safety testing",
+  "dek": "Denis Shilov says frontier labs run 'safety theater' and has started White Circle to offer an alternative.",
+  "body": "Denis Shilov, an ex-Anthropic researcher, has launched a company called White Circle and says current front‑line AI labs are running \"safety theater\" instead of rigorous security testing. Shilov positions White Circle as an alternative approach to how high-capability models are evaluated.\n\n## Why it matters\n\nShilov’s critique targets how large AI developers test models for dangerous or unintended behavior—an area tied to customer trust, market competition, and regulatory scrutiny. If his assessment is correct, testing practices at prominent labs could leave models less secure than public reports suggest. White Circle aims to insert a new player and methodology into an area where customers and regulators are increasingly attentive.\n\n## The details\n\n- Denis Shilov is a former researcher at Anthropic.\n- He started a company named White Circle to address AI safety testing.\n- Shilov alleges that frontier labs engage in \"safety theater,\" meaning they present the appearance of rigorous testing without delivering proper security verification.\n- White Circle is presented by Shilov as an alternative to existing testing approaches.\n- Reporting on this story appears in WIRED; other outlets including The Tech Buzz have covered the launch.\n\n## What to watch\n\nWatch whether White Circle publishes its testing methodology and how it defines shortcomings in current lab practices; those details will determine whether the claim of \"safety theater\" is verifiable. Also watch for any response from major model developers and whether customers or regulators cite White Circle’s work when assessing lab disclosures.\n\nSource: reporting by WIRED.",
+  "section": "ai",
+  "tags": [
+    "AI safety",
+    "startups",
+    "Anthropic"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+    "alt": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+    "credit": "WIRED"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+    "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "source": "WIRED"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-08T10:06:08.122Z",
+  "updatedAt": "2026-12-08T10:06:08.122Z",
+  "publishedAt": null
+}

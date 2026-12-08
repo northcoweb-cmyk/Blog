@@ -1,31 +1,30 @@
 [
   {
-    "slug": "nvidia-racing-to-meet-sec-filing-deadline",
-    "title": "Nvidia racing to meet SEC filing deadline",
-    "dek": "Nvidia is scrambling to file a required SEC document; research firm Citrini says late filers tend to see their shares underperform afterward.",
-    "section": "policy",
+    "slug": "ex-anthropic-researcher-launches-white-circle-to-change-ai-safety-testing",
+    "title": "Ex-Anthropic researcher launches White Circle to change AI safety testing",
+    "dek": "Denis Shilov says frontier labs run 'safety theater' and has started White Circle to offer an alternative.",
+    "section": "ai",
     "tags": [
-      "Nvidia",
-      "SEC",
-      "stocks",
-      "Citrini"
+      "AI safety",
+      "startups",
+      "Anthropic"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://images.mktw.net/im-97940848",
-      "alt": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
-      "credit": "MarketWatch"
+      "url": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+      "alt": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "credit": "WIRED"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
-      "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508",
-      "source": "MarketWatch"
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "source": "WIRED"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-08T10:06:07.196Z",
-    "updatedAt": "2026-12-08T10:06:07.196Z",
+    "createdAt": "2026-12-08T10:06:08.122Z",
+    "updatedAt": "2026-12-08T10:06:08.122Z",
     "publishedAt": null,
     "readingTime": 1
   },
