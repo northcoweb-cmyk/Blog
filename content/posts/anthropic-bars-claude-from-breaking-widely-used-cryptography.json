@@ -1,0 +1,29 @@
+{
+  "slug": "anthropic-bars-claude-from-breaking-widely-used-cryptography",
+  "title": "Anthropic bars Claude from breaking widely used cryptography",
+  "dek": "Anthropic updates rules for its Claude model after a joint call to adopt post‑quantum cryptography.",
+  "body": "Anthropic has prohibited using its Claude AI to develop new attacks on widely used cryptography. The company says the restriction follows a joint statement that urged adoption of post‑quantum cryptography , cryptographic methods designed to resist quantum-computer attacks.\n\n## Why it matters\n\nCryptography underpins secure communications, financial transactions and data protection for companies and consumers. A policy change at a major AI provider affects researchers, security teams and malicious actors who might try to use large language models to find or automate cryptographic attacks.\n\nThis move also intersects with broader conversations about how AI companies should handle capabilities that could enable cyberattacks and with industry efforts to prepare for the risk posed by future quantum computers.\n\n## The details\n\n- Anthropic says it will not allow Claude to be used to develop new attacks on \"widely used cryptography.\" The company framed the update as a response to concerns raised in a joint statement calling for adoption of post‑quantum cryptography.\n- The joint statement advocates shifting to cryptographic algorithms that aim to remain secure against quantum-computer threats; Anthropic cites that statement in connection with its new rule.\n- Public reports state the ban applies to Claude specifically; the company has positioned the change as a policy restriction rather than a technical limitation of the model.\n- Reports do not specify how Anthropic will enforce the restriction, what penalties will apply for violations, or whether similar limits will apply to internal research or to other Anthropic products.\n- Available coverage does not identify which specific cryptographic algorithms or protocols Anthropic considers \"widely used\", nor does it provide a timeline for the rule's rollout.\n\n## What to watch\n\nWatch for details from Anthropic on enforcement: whether the company will implement monitoring, contractual restrictions, API-level blocks or other technical controls. Expect security teams and cryptographers to push for clarity on scope — which algorithms are covered and whether classified or governmental research is treated differently.\n\nAlso monitor whether other AI providers adopt similar prohibitions or publish aligned safety policies; coordination across firms would affect how researchers and attackers interact with large language models.\n\nSource: reporting by Engadget.",
+  "section": "policy",
+  "tags": [
+    "anthropic",
+    "cryptography",
+    "ai-policy"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://www.engadget.com/img/gallery/anthropic-bans-using-claude-to-break-widely-used-cryptography/l-intro-1796770427.jpg",
+    "alt": "Anthropic bans using Claude to break widely used cryptography",
+    "credit": "Engadget"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Anthropic bans using Claude to break widely used cryptography",
+    "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+    "source": "Engadget"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-09T10:06:14.728Z",
+  "updatedAt": "2026-12-09T10:06:14.728Z",
+  "publishedAt": null
+}
