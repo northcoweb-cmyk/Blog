@@ -1,0 +1,30 @@
+{
+  "slug": "anthropic-blocks-claude-from-researching-ways-to-break-encryption",
+  "title": "Anthropic blocks Claude from researching ways to break encryption",
+  "dek": "Anthropic says it has added guardrails to prevent Claude users from probing vulnerabilities in widely used encryption algorithms.",
+  "body": "Anthropic has implemented guardrails that stop users of its AI assistant Claude from researching methods to try to break widely used encryption algorithms. The company framed the change as a restriction on cryptanalysis-style queries, according to reporting by TechCrunch and coverage in Bloomberg, Politico, Euronews and Techzine Global.\n\n## Why it matters\n\nEncryption underpins secure communications, financial transactions and data protection. A policy that blocks AI-driven assistance for probing or discovering weaknesses affects researchers, security teams and adversaries differently: it limits the toolset available to legitimate security testing and could reduce avenues for misuse. The change also reflects growing scrutiny of what capabilities AI providers should allow, with implications for competition among model makers and for regulators focused on cyber risk.\n\n## The details\n\n- Who: Anthropic, the developer of the Claude family of AI assistants, has made the change.\n- What: The company added guardrails designed to prevent Claude from being used to research ways to try to break widely used encryption algorithms.\n- How reported: TechCrunch first reported the move; Bloomberg, Politico, Euronews and Techzine Global also covered the story.\n- Scope: The guardrails target user activity that would research vulnerabilities in encryption; the specific implementation details and the exact list of forbidden queries or algorithms have not been disclosed in the reporting.\n- Rationale: Anthropic framed the guardrails as a preventive measure against use of the model for cryptanalysis-style activity, according to the reporting; further internal policy language or technical controls have not been published in the sources.\n\n## What to watch\n\nWatch for three things. One, whether Anthropic publishes technical guidance or policy text that clarifies which queries are blocked and how the block is enforced. Two, whether other large AI providers adopt similar limits or publish divergent stances on AI-assisted security research. Three, whether the restriction prompts responses from the security research community about alternative workflows for legitimate vulnerability testing, or from regulators interested in AI risk and cybersecurity.\n\nSource: reporting by TechCrunch.",
+  "section": "policy",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "cybersecurity",
+    "policy"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+    "alt": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "credit": "TechCrunch"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "source": "TechCrunch"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-09T10:06:13.947Z",
+  "updatedAt": "2026-12-09T10:06:13.947Z",
+  "publishedAt": null
+}
