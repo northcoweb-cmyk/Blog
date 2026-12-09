@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Morning Edition",
+    "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "count": 6
+  },
+  {
     "date": "2026-12-08",
     "title": "Morning Edition",
     "headline": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
