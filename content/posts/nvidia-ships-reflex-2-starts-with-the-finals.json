@@ -1,0 +1,29 @@
+{
+  "slug": "nvidia-ships-reflex-2-starts-with-the-finals",
+  "title": "Nvidia ships Reflex 2, starts with The Finals",
+  "dek": "Reflex 2, a latency-reduction update for GeForce RTX GPUs first announced nearly two years ago, launches today in The Finals.",
+  "body": "Nvidia announces Reflex 2 is available today and is appearing first in The Finals. The update targets latency on all GeForce RTX GPUs; Nvidia had first announced the technology almost two years ago but is only rolling out Reflex 2 now.\n\n## Why it matters\nReflex is designed to reduce input and rendering latency in games, and latency affects both multiplayer and single-player experiences. The original Reflex already has meaningful reach: more than 200 games support the first-generation tech. A second-generation release could change how developers and players experience responsiveness on GeForce RTX hardware.\n\n## The details\n- Nvidia is releasing Reflex 2 now, with The Finals as the first game to ship support.  \n- Reflex 2 supports all GeForce RTX GPUs.  \n- Nvidia first announced Reflex 2 almost two years ago.  \n- The original Reflex technology is supported in more than 200 games.  \n- Nvidia says nothing publicly about why Reflex 2 took almost two years to arrive.\n\n## What to watch\nWatch how quickly other games add Reflex 2 support compared with the original Reflex rollout across 200-plus titles. Also watch for technical details from Nvidia about how Reflex 2 differs from the first version and which RTX GPU models get full benefits.\n\nSource: reporting by The Verge.",
+  "section": "tech",
+  "tags": [
+    "Nvidia",
+    "gaming",
+    "latency"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25728971/STK083_NVIDIA_2_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "alt": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+    "credit": "The Verge"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+    "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+    "source": "The Verge"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-10T10:06:10.034Z",
+  "updatedAt": "2026-12-10T10:06:10.034Z",
+  "publishedAt": null
+}
