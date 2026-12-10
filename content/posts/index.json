@@ -1,5 +1,35 @@
 [
   {
+    "slug": "anthropic-blocks-claude-from-being-used-to-break-encryption",
+    "title": "Anthropic blocks Claude from being used to break encryption",
+    "dek": "Anthropic says its Claude chatbot is now banned from being used to research or exploit widely used encryption, and tech companies are urging stronger cyber defenses against AI-assisted attacks.",
+    "section": "tech",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "cybersecurity",
+      "AI policy"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+      "alt": "Anthropic tries to block Claude from being used to crack security systems",
+      "credit": "Hacker News"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "source": "Hacker News"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-10T10:06:08.937Z",
+    "updatedAt": "2026-12-10T10:06:08.937Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "anthropic-bars-claude-from-breaking-widely-used-cryptography",
     "title": "Anthropic bars Claude from breaking widely used cryptography",
     "dek": "Anthropic updates rules for its Claude model after a joint call to adopt post‑quantum cryptography.",

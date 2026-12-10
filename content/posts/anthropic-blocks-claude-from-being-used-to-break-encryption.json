@@ -1,0 +1,30 @@
+{
+  "slug": "anthropic-blocks-claude-from-being-used-to-break-encryption",
+  "title": "Anthropic blocks Claude from being used to break encryption",
+  "dek": "Anthropic says its Claude chatbot is now banned from being used to research or exploit widely used encryption, and tech companies are urging stronger cyber defenses against AI-assisted attacks.",
+  "body": "Anthropic has moved to prevent its Claude AI from being used to research or exploit vulnerabilities in widely used encryption and other security systems. Multiple outlets report the company updated its usage policies and technical controls to block those classes of queries, and broader tech players are urging organisations to strengthen cyber-security against AI-enabled attacks.\n\n## Why it matters\n\nAI models can assist in analyzing software, protocols and configuration details — tasks that could be repurposed to find or exploit security flaws. By restricting Claude, Anthropic aims to reduce the risk that its model becomes a tool for attackers, which has implications for enterprise customers, regulators and other AI providers. Security teams must weigh new AI-augmented threats alongside traditional vulnerabilities.\n\n## The details\n\n- Anthropic has banned use of Claude for researching vulnerabilities in widely used encryption and for cracking security systems, according to coverage in The Washington Post, TechCrunch, The Guardian and the BBC.\n- News outlets report Anthropic implemented policy and access changes intended to block those sorts of queries to Claude.\n- The BBC and other outlets say tech companies are urging organisations to beef up cyber-security measures in response to concerns about AI-assisted attacks.\n- Reporting does not specify the technical enforcement mechanisms Anthropic is using, nor does it quantify how effective the blocks are in practice.\n- Coverage does not provide details on whether the policy applies to all Claude deployments, enterprise customers, or mirrors and forks of the model.\n- Reports do not include comments from external security researchers measuring the change or from organisations that rely on Claude for legitimate security research.\n\n## What to watch\n\nWatch for technical documentation or security advisories from Anthropic that explain how the restrictions are enforced and whether they cover all Claude interfaces. Monitor statements from enterprise customers and security researchers about whether the blocks prevent legitimate defensive research, and whether attackers find workarounds. Regulators and other AI providers may respond with their own rules or guidance on the acceptable use of models in security research.\n\nSource: reporting by Hacker News.",
+  "section": "tech",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "cybersecurity",
+    "AI policy"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+    "alt": "Anthropic tries to block Claude from being used to crack security systems",
+    "credit": "Hacker News"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Anthropic tries to block Claude from being used to crack security systems",
+    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+    "source": "Hacker News"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-10T10:06:08.937Z",
+  "updatedAt": "2026-12-10T10:06:08.937Z",
+  "publishedAt": null
+}
