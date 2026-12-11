@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Morning Edition",
+    "headline": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts",
+    "count": 6
+  },
+  {
     "date": "2026-12-10",
     "title": "Morning Edition",
     "headline": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
