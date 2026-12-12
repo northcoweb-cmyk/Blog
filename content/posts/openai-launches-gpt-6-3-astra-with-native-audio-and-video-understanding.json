@@ -1,0 +1,30 @@
+{
+  "slug": "openai-launches-gpt-6-3-astra-with-native-audio-and-video-understanding",
+  "title": "OpenAI Launches GPT-6.3 Astra with Native Audio and Video Understanding",
+  "dek": "New GPT-6.3 Astra model processes audio and video directly, improving efficiency and capability.",
+  "body": "OpenAI has introduced GPT-6.3 Astra, its latest flagship AI model capable of natively understanding audio and video. Unlike previous versions that relied on breaking down video and sound into still images or text transcripts, Astra processes these data types directly. This marks a significant step in how AI models handle multimodal inputs.\n\n## Why it matters\n\nNative audio and video processing reduces the need for intermediary data conversions, potentially improving response speed and accuracy. This capability positions OpenAI competitively in the AI market as demand grows for models that can interpret diverse media formats. It also has implications for applications in content analysis, customer service, and accessibility technologies. Efficiency gains may translate into lower operational costs for companies deploying these models.\n\n## The details\n\n- GPT-6.3 Astra is OpenAI’s new flagship AI model.\n- It can natively perceive and process audio and video inputs directly, without converting them first into still images or text.\n- This capability is a first for OpenAI’s GPT series.\n- The model is described as more efficient than previous iterations.\n- Specific performance metrics, deployment timelines, or pricing details have not been disclosed.\n- The rollout follows earlier GPT versions that handled multimedia inputs via external tools and conversions.\n\n## What to watch\n\nMonitor how OpenAI integrates GPT-6.3 Astra into its product suite and partnerships. The model’s native audio and video understanding could shift market expectations for AI applications in media-heavy industries. Regulatory scrutiny around AI handling of multimedia content and privacy may also increase as these models gain adoption.\n\nSource: reporting by The Verge.",
+  "section": "models",
+  "tags": [
+    "OpenAI",
+    "GPT-6.3",
+    "AI models",
+    "multimodal AI"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
+    "alt": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "credit": "The Verge"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "source": "The Verge"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-12T10:06:01.869Z",
+  "updatedAt": "2026-12-12T10:06:01.869Z",
+  "publishedAt": null
+}

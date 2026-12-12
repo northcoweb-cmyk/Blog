@@ -1,31 +1,31 @@
 [
   {
-    "slug": "google-updates-synthid-detector-with-c2pa-metadata-support-and-verify-ai-api",
-    "title": "Google Updates SynthID Detector with C2PA Metadata Support and Verify AI API",
-    "dek": "Google enhances its AI content verification tools to check C2PA credentials and launches a new API for broader use.",
+    "slug": "openai-launches-gpt-6-3-astra-with-native-audio-and-video-understanding",
+    "title": "OpenAI Launches GPT-6.3 Astra with Native Audio and Video Understanding",
+    "dek": "New GPT-6.3 Astra model processes audio and video directly, improving efficiency and capability.",
     "section": "models",
     "tags": [
-      "Google",
-      "SynthID Detector",
-      "C2PA",
-      "AI verification"
+      "OpenAI",
+      "GPT-6.3",
+      "AI models",
+      "multimodal AI"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
-      "alt": "New updates to SynthID Detector",
-      "credit": "Google"
+      "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
+      "alt": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "credit": "The Verge"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google"
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-12T10:06:01.329Z",
-    "updatedAt": "2026-12-12T10:06:01.329Z",
+    "createdAt": "2026-12-12T10:06:01.869Z",
+    "updatedAt": "2026-12-12T10:06:01.869Z",
     "publishedAt": null,
     "readingTime": 1
   },
