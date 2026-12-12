@@ -1,0 +1,30 @@
+{
+  "slug": "google-updates-synthid-detector-with-c2pa-metadata-support-and-verify-ai-api",
+  "title": "Google Updates SynthID Detector with C2PA Metadata Support and Verify AI API",
+  "dek": "Google enhances its AI content verification tools to check C2PA credentials and launches a new API for broader use.",
+  "body": "Google updates its SynthID Detector to include verification of C2PA Content Credentials metadata embedded in images and videos. Alongside this, Google launches the Verify AI API, designed to help developers integrate AI content verification into their applications.\n\n## Why it matters\n\nThe updates come amid growing concerns over synthetic media and misinformation. Verifying AI-generated content through embedded metadata like C2PA credentials helps platforms and users distinguish authentic content from manipulated or synthetic material. Google’s move also signals increasing industry focus on standardizing AI content provenance to address regulatory and trust issues.\n\n## The details\n\n- SynthID Detector now checks for C2PA Content Credentials, a metadata standard that records content origin and modifications.\n- The detector supports images and videos, extending its scope beyond static images.\n- Google introduces the Verify AI API, enabling third parties to access SynthID detection capabilities programmatically.\n- These tools aim to improve transparency and trust in AI-generated content by verifying its provenance.\n- Google’s blog and The Verge report confirm these updates but do not specify pricing or rollout timelines for the new API.\n\n## What to watch\n\nAdoption of C2PA metadata standards will be critical to the effectiveness of these tools. Google’s Verify AI API could become a foundational service for platforms needing to authenticate AI content at scale. Competitors and regulators may respond by developing similar verification tools or standards.\n\nSource: reporting by Google.",
+  "section": "models",
+  "tags": [
+    "Google",
+    "SynthID Detector",
+    "C2PA",
+    "AI verification"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
+    "alt": "New updates to SynthID Detector",
+    "credit": "Google"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "source": "Google"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-12T10:06:01.329Z",
+  "updatedAt": "2026-12-12T10:06:01.329Z",
+  "publishedAt": null
+}

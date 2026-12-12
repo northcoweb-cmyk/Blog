@@ -1,5 +1,35 @@
 [
   {
+    "slug": "google-updates-synthid-detector-with-c2pa-metadata-support-and-verify-ai-api",
+    "title": "Google Updates SynthID Detector with C2PA Metadata Support and Verify AI API",
+    "dek": "Google enhances its AI content verification tools to check C2PA credentials and launches a new API for broader use.",
+    "section": "models",
+    "tags": [
+      "Google",
+      "SynthID Detector",
+      "C2PA",
+      "AI verification"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
+      "alt": "New updates to SynthID Detector",
+      "credit": "Google"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-12T10:06:01.329Z",
+    "updatedAt": "2026-12-12T10:06:01.329Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "chamberlain-retreats-after-myq-terms-would-have-claimed-users-data",
     "title": "Chamberlain retreats after MyQ terms would have claimed users' data",
     "dek": "The garage-door maker backtracks on language that appeared to grant it a perpetual license to user data and AI training.",
