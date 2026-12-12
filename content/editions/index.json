@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Morning Edition",
+    "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "count": 6
+  },
+  {
     "date": "2026-12-11",
     "title": "Morning Edition",
     "headline": "Anthropic Launches Claude Async Tools: Agents Work While Slow Jobs Run, Developers Enforce Timeouts",
