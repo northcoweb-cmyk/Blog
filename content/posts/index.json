@@ -1,5 +1,35 @@
 [
   {
+    "slug": "microsoft-launches-ai-literacy-tools-to-enhance-student-critical-thinking",
+    "title": "Microsoft Launches AI Literacy Tools to Enhance Student Critical Thinking",
+    "dek": "New resources aim to help small businesses train employees on practical AI use",
+    "section": "mainstreet",
+    "tags": [
+      "Microsoft",
+      "AI literacy",
+      "small business",
+      "education"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://media.smallbiztrends.com/2026/12/microsoft-news-microsoft-introduces-ai-literacy-tools-to-boost-student-critical-thinking-100x100.jpg",
+      "alt": "Microsoft Introduces AI Literacy Tools to Boost Student Critical Thinking",
+      "credit": "Small Business Trends"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Microsoft Introduces AI Literacy Tools to Boost Student Critical Thinking",
+      "url": "https://smallbiztrends.com/microsoft-introduces-ai-literacy-tools-to-boost-student-critical-thinking/",
+      "source": "Small Business Trends"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-13T10:06:06.706Z",
+    "updatedAt": "2026-12-13T10:06:06.706Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "openai-launches-gpt-6-3-astra-with-native-audio-and-video-understanding",
     "title": "OpenAI Launches GPT-6.3 Astra with Native Audio and Video Understanding",
     "dek": "New GPT-6.3 Astra model processes audio and video directly, improving efficiency and capability.",
