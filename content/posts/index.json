@@ -1,5 +1,35 @@
 [
   {
+    "slug": "microsoft-president-urges-congress-to-speed-ai-safety-regulations",
+    "title": "Microsoft President Urges Congress to Speed AI Safety Regulations",
+    "dek": "Brad Smith warns that lack of public trust in AI could slow innovation.",
+    "section": "markets",
+    "tags": [
+      "Microsoft",
+      "AI regulation",
+      "public trust",
+      "Brad Smith"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://image.cnbcfm.com/api/v1/image/108566401-1796739905804-gettyimages-2308307356-AFP_D9UV93D.jpeg?v=1796739989&w=1920&h=1080",
+      "alt": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "credit": "CNBC"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "source": "CNBC"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-14T10:06:00.183Z",
+    "updatedAt": "2026-12-14T10:06:00.183Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "google-updates-synthid-detector-to-verify-ai-content-credentials",
     "title": "Google Updates SynthID Detector to Verify AI Content Credentials",
     "dek": "SynthID Detector now checks C2PA metadata and launches Verify AI API for content verification",

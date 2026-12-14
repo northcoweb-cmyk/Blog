@@ -1,0 +1,30 @@
+{
+  "slug": "microsoft-president-urges-congress-to-speed-ai-safety-regulations",
+  "title": "Microsoft President Urges Congress to Speed AI Safety Regulations",
+  "dek": "Brad Smith warns that lack of public trust in AI could slow innovation.",
+  "body": "Microsoft President Brad Smith told Congress that delays in AI safety regulation risk undermining public confidence and stalling technological progress. He emphasized the need for faster government action to establish safeguards around artificial intelligence development.\n\n## Why it matters\n\nPublic trust is a crucial factor for the adoption and advancement of AI technologies. Without clear regulations and safety measures, users and businesses may hesitate to embrace AI, limiting its commercial potential. Microsoft, a major player in AI development, faces competitive pressures to balance rapid innovation with responsible deployment to maintain market leadership.\n\n## The details\n\n- Brad Smith made his remarks during a congressional hearing focused on AI policy.\n- He called for expedited legislative efforts to implement AI safety standards.\n- Smith linked safety risks directly to the risk of eroding public trust.\n- The lack of trust could slow innovation by reducing user adoption and investment.\n- No specific regulatory proposals or timelines were provided during the testimony.\n\n## What to watch\n\nCongressional committees will likely continue evaluating AI regulation frameworks in the coming months. Industry leaders like Microsoft will push for clear rules that enable innovation while addressing safety concerns. The pace and scope of any new legislation will impact how AI products reach the market and how companies compete.\n\nSource: reporting by CNBC.",
+  "section": "markets",
+  "tags": [
+    "Microsoft",
+    "AI regulation",
+    "public trust",
+    "Brad Smith"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108566401-1796739905804-gettyimages-2308307356-AFP_D9UV93D.jpeg?v=1796739989&w=1920&h=1080",
+    "alt": "Microsoft president warns lack of public trust could hold back AI innovation",
+    "credit": "CNBC"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+    "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+    "source": "CNBC"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-14T10:06:00.183Z",
+  "updatedAt": "2026-12-14T10:06:00.183Z",
+  "publishedAt": null
+}
