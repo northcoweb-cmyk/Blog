@@ -1,5 +1,35 @@
 [
   {
+    "slug": "google-gemini-launches-ai-agent-to-aid-small-business-operations",
+    "title": "Google Gemini Launches AI Agent to Aid Small Business Operations",
+    "dek": "New Gemini AI agent offers proactive task management and email support for small businesses",
+    "section": "models",
+    "tags": [
+      "Google Gemini",
+      "AI agents",
+      "small business",
+      "productivity"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://media.smallbiztrends.com/2026/12/gemini-news-google-gemini-unveils-new-agent-for-seamless-proactive-assistance-100x100.jpg",
+      "alt": "Google Gemini Unveils New Agent for Seamless, Proactive Assistance",
+      "credit": "Small Business Trends"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Google Gemini Unveils New Agent for Seamless, Proactive Assistance",
+      "url": "https://smallbiztrends.com/google-gemini-unveils-new-agent-for-seamless-proactive-assistance/",
+      "source": "Small Business Trends"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-15T10:06:10.546Z",
+    "updatedAt": "2026-12-15T10:06:10.546Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "anthropic-survey-finds-ai-safety-top-priority-for-claude-users",
     "title": "Anthropic Survey Finds AI Safety Top Priority for Claude Users",
     "dek": "Over 490,000 users of Anthropic’s Claude AI emphasize demand for safer AI systems.",
