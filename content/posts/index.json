@@ -1,31 +1,31 @@
 [
   {
-    "slug": "google-gemini-launches-ai-agent-to-aid-small-business-operations",
-    "title": "Google Gemini Launches AI Agent to Aid Small Business Operations",
-    "dek": "New Gemini AI agent offers proactive task management and email support for small businesses",
-    "section": "models",
+    "slug": "openai-launches-skydive-to-speed-up-chatgpt-on-mac-apps",
+    "title": "OpenAI Launches Skydive to Speed Up ChatGPT on Mac Apps",
+    "dek": "Skydive lets ChatGPT control Mac applications up to 26 times faster via voice or text",
+    "section": "mainstreet",
     "tags": [
-      "Google Gemini",
-      "AI agents",
-      "small business",
-      "productivity"
+      "OpenAI",
+      "ChatGPT",
+      "Mac",
+      "AI productivity"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://media.smallbiztrends.com/2026/12/gemini-news-google-gemini-unveils-new-agent-for-seamless-proactive-assistance-100x100.jpg",
-      "alt": "Google Gemini Unveils New Agent for Seamless, Proactive Assistance",
+      "url": "https://media.smallbiztrends.com/2026/12/news-article-openai-launches-skydive-ai-that-operates-mac-apps-up-to-26x-faster-100x100.jpg",
+      "alt": "OpenAI Launches Skydive, AI That Operates Mac Apps Up to 26× Faster",
       "credit": "Small Business Trends"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Google Gemini Unveils New Agent for Seamless, Proactive Assistance",
-      "url": "https://smallbiztrends.com/google-gemini-unveils-new-agent-for-seamless-proactive-assistance/",
+      "title": "OpenAI Launches Skydive, AI That Operates Mac Apps Up to 26× Faster",
+      "url": "https://smallbiztrends.com/openai-launches-skydive-ai-that-operates-mac-apps-up-to-26x-faster/",
       "source": "Small Business Trends"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-15T10:06:10.546Z",
-    "updatedAt": "2026-12-15T10:06:10.546Z",
+    "createdAt": "2026-12-15T10:06:10.787Z",
+    "updatedAt": "2026-12-15T10:06:10.787Z",
     "publishedAt": null,
     "readingTime": 1
   },

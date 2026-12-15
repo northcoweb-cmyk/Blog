@@ -1,0 +1,30 @@
+{
+  "slug": "openai-launches-skydive-to-speed-up-chatgpt-on-mac-apps",
+  "title": "OpenAI Launches Skydive to Speed Up ChatGPT on Mac Apps",
+  "dek": "Skydive lets ChatGPT control Mac applications up to 26 times faster via voice or text",
+  "body": "OpenAI has introduced Skydive, a new tool that allows ChatGPT to operate Mac applications using voice or text commands. The technology accelerates app control, reportedly running between 17 and 26 times faster than previous methods. Skydive targets Mac users, including small businesses, aiming to enhance productivity by simplifying app navigation.\n\n## Why it matters\nSkydive could change how users interact with desktop software by integrating AI-driven control that significantly reduces latency. For small businesses, this means faster task execution and potentially lower operational friction when managing Mac-based workflows. OpenAI’s move also intensifies competition in AI-assisted user interfaces, pitting it against other voice and automation tools. Privacy, cost, and accuracy remain key concerns as AI systems gain deeper access to user data and device controls.\n\n## The details\n- Skydive enables ChatGPT to navigate Mac apps via voice or text inputs.\n- The new agent runs commands 17 to 26 times faster than prior versions.\n- The feature is designed to benefit small businesses by improving operational speed and efficiency.\n- Users should consider cost implications, privacy safeguards, and the accuracy of AI-driven commands.\n- The exact pricing model and availability details for Skydive have not been disclosed.\n- OpenAI has not provided specifics on data handling or security protocols related to Skydive.\n\n## What to watch\nOpenAI’s rollout of Skydive will be closely observed for its impact on user productivity and workflow integration. Monitoring how the tool handles privacy and data security will be critical as AI systems gain deeper device access. Competitors may respond with similar AI-driven desktop control features, influencing market dynamics in productivity software.\n\nSource: reporting by Small Business Trends.",
+  "section": "mainstreet",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Mac",
+    "AI productivity"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://media.smallbiztrends.com/2026/12/news-article-openai-launches-skydive-ai-that-operates-mac-apps-up-to-26x-faster-100x100.jpg",
+    "alt": "OpenAI Launches Skydive, AI That Operates Mac Apps Up to 26× Faster",
+    "credit": "Small Business Trends"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "OpenAI Launches Skydive, AI That Operates Mac Apps Up to 26× Faster",
+    "url": "https://smallbiztrends.com/openai-launches-skydive-ai-that-operates-mac-apps-up-to-26x-faster/",
+    "source": "Small Business Trends"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-15T10:06:10.787Z",
+  "updatedAt": "2026-12-15T10:06:10.787Z",
+  "publishedAt": null
+}
