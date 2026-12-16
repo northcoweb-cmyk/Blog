@@ -1,0 +1,30 @@
+{
+  "slug": "google-deepmind-launches-lyria-4-ai-music-model-with-section-editing",
+  "title": "Google DeepMind Launches Lyria 4 AI Music Model with Section Editing",
+  "dek": "Lyria 4 lets users build songs from riffs and text prompts without full regeneration",
+  "body": "Google DeepMind has introduced Lyria 4, an AI music model that enables users to create and edit songs by uploading their own recordings and using text instructions to modify specific parts without recreating the entire track.\n\n## Why it matters\n\nLyria 4 advances AI-assisted music production by allowing more granular control over individual song elements such as lyrics, stems (separate audio tracks), and sections. This reduces the need for full track regeneration, potentially saving time and computing resources. It also opens new possibilities for musicians and producers to build on their own raw inputs like guitar riffs or hummed melodies.\n\nThe rollout across multiple Google services signals the company’s intent to integrate AI music tools more deeply into its ecosystem. Full editing capabilities and wider availability are planned in the coming months, indicating ongoing development and competition in AI music generation.\n\n## The details\n\n- Lyria 4 accepts user-uploaded audio, including guitar riffs and hummed melodies, as a creative starting point.\n- Users can edit individual song sections, lyrics, and stems using text prompts.\n- Unlike previous models, Lyria 4 does not require regenerating the entire track when making edits.\n- The model is currently being introduced across several Google services.\n- Broader access and complete editing features will be available in the near future.\n\n## What to watch\n\nHow Google integrates Lyria 4 into its existing platforms will determine its adoption among musicians and content creators. The upcoming expansion of editing capabilities and user access will be critical to assessing its competitive stance against other AI music tools. Regulatory and copyright considerations around AI-generated music remain unresolved and could impact Lyria 4’s deployment.\n\nSource: reporting by The Decoder.",
+  "section": "models",
+  "tags": [
+    "Google DeepMind",
+    "AI music",
+    "Lyria 4",
+    "music technology"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
+    "alt": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+    "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-16T10:06:11.041Z",
+  "updatedAt": "2026-12-16T10:06:11.041Z",
+  "publishedAt": null
+}
