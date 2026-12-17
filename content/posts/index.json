@@ -1,31 +1,31 @@
 [
   {
-    "slug": "house-democrats-probe-fbi-on-nvidia-ceo-spy-affair-handling",
-    "title": "House Democrats Probe FBI on Nvidia CEO Spy Affair Handling",
-    "dek": "Democrats allege FBI withheld information from Jensen Huang amid suspected Chinese espionage",
-    "section": "policy",
+    "slug": "google-launches-gemini-decision-2-for-faster-multimodal-ai-decisions",
+    "title": "Google Launches Gemini Decision 2 for Faster, Multimodal AI Decisions",
+    "dek": "Gemini Decision 2 improves long-context handling and routing, enhancing Google's AI decision API.",
+    "section": "models",
     "tags": [
-      "FBI",
-      "Nvidia",
-      "Jensen Huang",
-      "House Judiciary"
+      "Google",
+      "AI",
+      "Gemini",
+      "Decision API"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344841316231_701904-e1797460224848.jpg?w=900",
-      "alt": "Raskin launches probe into FBI handling of Huang affair",
-      "credit": "The Hill"
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp",
+      "alt": "Gemini Decision 2: A frontier decision model",
+      "credit": "Google"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Raskin launches probe into FBI handling of Huang affair",
-      "url": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
-      "source": "The Hill"
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-17T10:06:00.649Z",
-    "updatedAt": "2026-12-17T10:06:00.649Z",
+    "createdAt": "2026-12-17T10:06:00.927Z",
+    "updatedAt": "2026-12-17T10:06:00.927Z",
     "publishedAt": null,
     "readingTime": 1
   },

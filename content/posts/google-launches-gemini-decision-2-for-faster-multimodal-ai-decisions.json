@@ -1,0 +1,30 @@
+{
+  "slug": "google-launches-gemini-decision-2-for-faster-multimodal-ai-decisions",
+  "title": "Google Launches Gemini Decision 2 for Faster, Multimodal AI Decisions",
+  "dek": "Gemini Decision 2 improves long-context handling and routing, enhancing Google's AI decision API.",
+  "body": "Google has released Gemini Decision 2, an upgraded version of its Decisions API designed to deliver faster and more capable AI decision-making. The new model improves performance on tasks involving long context, multiple input types, and complex routing.\n\n## Why it matters\n\nGemini Decision 2 strengthens Google's position in the AI decision-making market, an area critical for applications requiring nuanced judgment across large datasets and varied inputs. The model's enhanced speed and multimodal capabilities can improve products that rely on AI to process and act on complex information in real time. This development comes amid increasing competition from other AI providers investing heavily in decision models. It also positions Google to better serve enterprise clients needing scalable, reliable AI decision services.\n\n## The details\n\n- Gemini Decision 2 is an upgrade to Google’s Decisions API, focusing on decision-making tasks.\n- It supports long-context inputs, improving the model’s ability to consider extensive information.\n- The model is multimodal, meaning it can process different types of data simultaneously (e.g., text and images).\n- It features improved routing capabilities, optimizing how decisions are directed within systems.\n- According to MarkTechPost, Gemini Decision 2 scored 79 on the AA benchmark, indicating strong performance.\n- Google DeepMind’s blog highlights the model as a \"frontier decision model,\" emphasizing advanced capabilities.\n- Specific commercial applications or integration timelines have not been detailed yet.\n\n## What to watch\n\nMonitor how Google integrates Gemini Decision 2 into its cloud and AI service offerings, especially for enterprise clients. Competitors’ responses in decision-focused AI models will shape the broader market dynamics. Regulatory scrutiny around AI decision-making transparency and accountability may also influence adoption and deployment.\n\nSource: reporting by Google.",
+  "section": "models",
+  "tags": [
+    "Google",
+    "AI",
+    "Gemini",
+    "Decision API"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp",
+    "alt": "Gemini Decision 2: A frontier decision model",
+    "credit": "Google"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "source": "Google"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-17T10:06:00.927Z",
+  "updatedAt": "2026-12-17T10:06:00.927Z",
+  "publishedAt": null
+}
