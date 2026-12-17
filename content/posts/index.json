@@ -1,5 +1,35 @@
 [
   {
+    "slug": "house-democrats-probe-fbi-on-nvidia-ceo-spy-affair-handling",
+    "title": "House Democrats Probe FBI on Nvidia CEO Spy Affair Handling",
+    "dek": "Democrats allege FBI withheld information from Jensen Huang amid suspected Chinese espionage",
+    "section": "policy",
+    "tags": [
+      "FBI",
+      "Nvidia",
+      "Jensen Huang",
+      "House Judiciary"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344841316231_701904-e1797460224848.jpg?w=900",
+      "alt": "Raskin launches probe into FBI handling of Huang affair",
+      "credit": "The Hill"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Raskin launches probe into FBI handling of Huang affair",
+      "url": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
+      "source": "The Hill"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-17T10:06:00.649Z",
+    "updatedAt": "2026-12-17T10:06:00.649Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "google-deepmind-launches-lyria-4-ai-music-model-with-section-editing",
     "title": "Google DeepMind Launches Lyria 4 AI Music Model with Section Editing",
     "dek": "Lyria 4 lets users build songs from riffs and text prompts without full regeneration",
