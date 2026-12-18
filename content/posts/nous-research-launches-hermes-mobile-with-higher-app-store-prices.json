@@ -1,0 +1,30 @@
+{
+  "slug": "nous-research-launches-hermes-mobile-with-higher-app-store-prices",
+  "title": "Nous Research Launches Hermes Mobile With Higher App Store Prices",
+  "dek": "Hermes Mobile app arrives on iPhone and Android, but subscriptions cost 50% more via app stores",
+  "body": "Nous Research has released Hermes Mobile, an official app for its Hermes AI agent, on iPhone, iPad, and Android devices. The app offers features including routines, voice conversations, and group chats with multiple agents. However, users subscribing through Apple’s App Store or Google Play face subscription prices about 50 percent higher than those subscribing directly on the web.\n\n## Why it matters\n\nThe price difference highlights ongoing tensions around app store commissions and pricing control. Apple and Google typically charge around 15 to 30 percent fees on in-app purchases, but the markup for Hermes Mobile subscriptions exceeds this range significantly. This gap could influence user adoption and create friction between Nous Research and platform operators.\n\nHigher app store prices may push some customers to subscribe via the web instead, affecting revenue distribution and user experience. The launch also marks a step for Nous Research to expand Hermes beyond desktop and web environments into mobile, a crucial move for competing in the AI assistant market.\n\n## The details\n\n- Hermes Mobile supports iPhone, iPad, and Android devices.\n- Features include routines (automated task sequences), voice interactions, and multi-agent group chats.\n- App store subscriptions cost roughly 50 percent more than web subscriptions.\n- The markup surpasses typical Apple and Google commission rates.\n- Nous Research is the developer behind Hermes, an open-source AI agent.\n- Pricing details for exact subscription tiers or numbers of users are not disclosed.\n\n## What to watch\n\nMonitor how the price discrepancy affects Hermes Mobile’s user growth and subscription revenue. Watch for any changes in Apple or Google’s policies or responses to this pricing strategy. Also, track whether Nous Research adjusts its pricing or offers incentives to steer users toward web subscriptions.\n\nSource: reporting by The Decoder.",
+  "section": "research",
+  "tags": [
+    "Nous Research",
+    "Hermes Mobile",
+    "App Store Pricing",
+    "AI Agents"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
+    "alt": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+    "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-18T10:06:08.437Z",
+  "updatedAt": "2026-12-18T10:06:08.437Z",
+  "publishedAt": null
+}
