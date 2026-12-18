@@ -1,0 +1,30 @@
+{
+  "slug": "google-to-ban-ai-agents-from-ad-platforms-starting-2027",
+  "title": "Google to Ban AI Agents from Ad Platforms Starting 2027",
+  "dek": "Google will require AI tools to use official APIs to access its ad systems to curb abuse and maintain stability.",
+  "body": "Google will prohibit AI agents and autonomous browsers from accessing its advertising platforms starting January 2027. Users currently employing third-party tools, cloud virtual machines, or custom scripts to interact with Google Ad Manager’s web interface must switch to Google’s official APIs. This policy aims to prevent malicious activities and ensure platform stability.\n\n## Why it matters\n\nGoogle controls a significant share of the digital advertising market, making this move impactful for advertisers and technology providers who rely on AI-driven automation. By restricting direct AI access, Google aims to reduce fraudulent behavior and maintain control over its ad ecosystem. This could reshape how companies integrate AI tools with Google’s platforms, potentially increasing compliance costs and limiting unauthorized automation.\n\n## The details\n\n- Ban effective from January 2027.\n- Applies to AI agents and autonomous browsers accessing Google’s ad platforms.\n- Users must stop using third-party tools, cloud virtual machines, or custom scripts to interact with Google Ad Manager’s web interface.\n- Google requires use of official APIs for any automated access.\n- The change is intended to curb malicious activity and improve platform stability.\n\n## What to watch\n\nWatch for how advertisers and AI tool developers adjust their workflows to comply with the new policy. Google’s enforcement approach and the technical limitations of the official APIs will influence adoption and potential workarounds. Regulators may also scrutinize this move amid broader concerns about platform control and AI governance.\n\nSource: reporting by The Decoder.",
+  "section": "policy",
+  "tags": [
+    "Google",
+    "AI",
+    "Advertising",
+    "Regulation"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+    "alt": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-18T10:06:07.559Z",
+  "updatedAt": "2026-12-18T10:06:07.559Z",
+  "publishedAt": null
+}

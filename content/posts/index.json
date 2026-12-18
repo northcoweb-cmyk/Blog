@@ -1,5 +1,35 @@
 [
   {
+    "slug": "google-to-ban-ai-agents-from-ad-platforms-starting-2027",
+    "title": "Google to Ban AI Agents from Ad Platforms Starting 2027",
+    "dek": "Google will require AI tools to use official APIs to access its ad systems to curb abuse and maintain stability.",
+    "section": "policy",
+    "tags": [
+      "Google",
+      "AI",
+      "Advertising",
+      "Regulation"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+      "alt": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "credit": "The Decoder"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-18T10:06:07.559Z",
+    "updatedAt": "2026-12-18T10:06:07.559Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "google-launches-gemini-decision-2-for-faster-multimodal-ai-decisions",
     "title": "Google Launches Gemini Decision 2 for Faster, Multimodal AI Decisions",
     "dek": "Gemini Decision 2 improves long-context handling and routing, enhancing Google's AI decision API.",
