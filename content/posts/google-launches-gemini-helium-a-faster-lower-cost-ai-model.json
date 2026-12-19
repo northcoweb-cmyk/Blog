@@ -1,0 +1,30 @@
+{
+  "slug": "google-launches-gemini-helium-a-faster-lower-cost-ai-model",
+  "title": "Google Launches Gemini Helium, a Faster, Lower-Cost AI Model",
+  "dek": "Gemini Helium targets high-volume workloads with improved speed and efficiency at competitive pricing",
+  "body": "Google has introduced Gemini Helium, a new AI model designed to deliver faster performance and greater efficiency for high-volume workloads, parallel subagents, and everyday tasks. It replaces the month-old Hydrogen model and aims to reduce coding costs for developers.\n\n## Why it matters\nGemini Helium enters a competitive market dominated by OpenAI and Anthropic, where pricing and speed are key factors for adoption. By offering a model that processes 251 tokens per second at lower prices, Google aims to attract customers seeking cost-effective AI solutions for coding and other applications. This launch signals Google's push to remain competitive in the AI economy amid ongoing pricing pressure.\n\n## The details\n- Gemini Helium offers 251 tokens per second throughput, improving speed over previous models.\n- Pricing is set at $1.50 for a lower tier and $7.50 for higher usage, targeting cost-conscious developers.\n- The model is optimized for parallel subagents, enabling simultaneous AI tasks.\n- It replaces Google's Hydrogen model, introduced just a month earlier.\n- Google positions Gemini Helium as suitable for everyday work and AI agents, implying broad applicability.\n- No specific performance benchmarks against competitors were disclosed.\n\n## What to watch\nGoogle’s pricing strategy with Gemini Helium will be closely monitored, especially in comparison to OpenAI and Anthropic’s offerings. Adoption rates among developers and enterprises will indicate whether Gemini Helium can gain traction in a market sensitive to both cost and performance. Further technical details and use cases will clarify its competitive position.\n\nSource: reporting by Google.",
+  "section": "models",
+  "tags": [
+    "Google",
+    "AI models",
+    "Gemini Helium",
+    "AI pricing"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
+    "alt": "Introducing Gemini Helium",
+    "credit": "Google"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Introducing Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "source": "Google"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-19T10:05:59.965Z",
+  "updatedAt": "2026-12-19T10:05:59.965Z",
+  "publishedAt": null
+}

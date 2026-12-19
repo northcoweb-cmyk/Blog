@@ -1,5 +1,35 @@
 [
   {
+    "slug": "google-launches-gemini-helium-a-faster-lower-cost-ai-model",
+    "title": "Google Launches Gemini Helium, a Faster, Lower-Cost AI Model",
+    "dek": "Gemini Helium targets high-volume workloads with improved speed and efficiency at competitive pricing",
+    "section": "models",
+    "tags": [
+      "Google",
+      "AI models",
+      "Gemini Helium",
+      "AI pricing"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
+      "alt": "Introducing Gemini Helium",
+      "credit": "Google"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Google"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-19T10:05:59.965Z",
+    "updatedAt": "2026-12-19T10:05:59.965Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "nous-research-launches-hermes-mobile-with-higher-app-store-prices",
     "title": "Nous Research Launches Hermes Mobile With Higher App Store Prices",
     "dek": "Hermes Mobile app arrives on iPhone and Android, but subscriptions cost 50% more via app stores",
