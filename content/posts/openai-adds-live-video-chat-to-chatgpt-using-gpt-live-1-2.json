@@ -1,0 +1,30 @@
+{
+  "slug": "openai-adds-live-video-chat-to-chatgpt-using-gpt-live-1-2",
+  "title": "OpenAI Adds Live Video Chat to ChatGPT Using GPT-Live-1.2",
+  "dek": "Users can now interact with ChatGPT through live video via their phone camera.",
+  "body": "OpenAI has introduced a live video chat feature to ChatGPT, allowing users to show their surroundings through their phone camera and receive responses based on the visual input. This capability is powered by OpenAI's new GPT-Live-1.2 model, which supports full-duplex video communication.\n\n## Why it matters\n\nThis update marks a significant expansion of ChatGPT's interactive abilities beyond text, potentially increasing user engagement and broadening the practical applications of the AI assistant. By incorporating live video, OpenAI aims to enhance real-time, context-aware assistance, which could impact sectors ranging from customer service to education. It also positions OpenAI competitively against other AI platforms integrating multimodal inputs. The development raises questions about privacy, data handling, and regulatory compliance as video data becomes part of AI interactions.\n\n## The details\n\n- OpenAI launched live video chat functionality within ChatGPT.\n- The feature uses the GPT-Live-1.2 model.\n- GPT-Live-1.2 supports full-duplex video, meaning simultaneous two-way video communication.\n- Users can show ChatGPT their environment via their phone camera for AI-generated responses.\n- The exact rollout scope, user limits, and platform availability have not been disclosed.\n- Details on privacy safeguards and data usage policies related to video input are not yet public.\n\n## What to watch\n\nMonitor how users adopt live video chat in ChatGPT and whether OpenAI expands this feature beyond mobile devices. Watch for competitor responses and any regulatory scrutiny concerning video data collection in AI services. Updates on privacy and security measures will be critical as this feature scales.\n\nSource: reporting by TechCrunch.",
+  "section": "ai",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "video chat",
+    "GPT-Live-1.2"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+    "alt": "OpenAI adds live video chat to ChatGPT",
+    "credit": "TechCrunch"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "source": "TechCrunch"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-19T10:06:00.376Z",
+  "updatedAt": "2026-12-19T10:06:00.376Z",
+  "publishedAt": null
+}
