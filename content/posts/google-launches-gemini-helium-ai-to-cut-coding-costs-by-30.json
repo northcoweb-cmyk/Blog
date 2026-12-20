@@ -1,0 +1,30 @@
+{
+  "slug": "google-launches-gemini-helium-ai-to-cut-coding-costs-by-30",
+  "title": "Google Launches Gemini Helium AI to Cut Coding Costs by 30%",
+  "dek": "Gemini Helium aims to undercut rivals OpenAI and Anthropic with faster, cheaper AI coding support",
+  "body": "Google has introduced Gemini Helium, a new AI model designed to reduce the cost of some coding tasks by up to 30%. This launch follows Google's recent release of the Gemini Hydrogen model, positioning Helium as a more cost-effective alternative in their AI lineup.\n\n## Why it matters\n\nThis move intensifies competition among leading AI developers, notably OpenAI and Anthropic, who are also racing to offer efficient coding AI solutions. Lowering coding costs can attract more developers and enterprises, potentially reshaping AI adoption in software development. The pricing pressure may influence how AI services are packaged and sold, affecting market dynamics and customer choices.\n\n## The details\n\n- Gemini Helium is a successor to the Gemini Hydrogen model, released about a month earlier.\n- Google claims Helium can cut coding task costs by up to 30%, emphasizing speed and affordability.\n- The launch is part of a broader pricing war among AI providers, including OpenAI and Anthropic.\n- Specific technical details about Helium’s architecture or performance metrics beyond cost savings have not been disclosed.\n- The model targets coding tasks, but the range of supported programming languages or integration options remains unspecified.\n\n## What to watch\n\nGoogle’s ability to scale Gemini Helium and integrate it with its existing AI ecosystem will be critical to its market impact. Competitors’ responses, particularly adjustments in pricing or capabilities from OpenAI and Anthropic, will shape the competitive environment. Regulatory scrutiny over AI pricing and usage could also influence how these models are deployed commercially.\n\nSource: reporting by CNBC.",
+  "section": "models",
+  "tags": [
+    "Google",
+    "AI",
+    "Gemini Helium",
+    "coding costs"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+    "alt": "Google launches Gemini Helium AI model that can cut coding costs",
+    "credit": "CNBC"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Google launches Gemini Helium AI model that can cut coding costs",
+    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+    "source": "CNBC"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-20T10:06:03.329Z",
+  "updatedAt": "2026-12-20T10:06:03.329Z",
+  "publishedAt": null
+}

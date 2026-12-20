@@ -1,31 +1,31 @@
 [
   {
-    "slug": "google-launches-gemini-helium-for-high-volume-ai-workloads",
-    "title": "Google launches Gemini Helium for high-volume AI workloads",
-    "dek": "Gemini Helium targets speed and efficiency in parallel AI tasks and everyday use",
+    "slug": "google-launches-gemini-helium-ai-to-cut-coding-costs-by-30",
+    "title": "Google Launches Gemini Helium AI to Cut Coding Costs by 30%",
+    "dek": "Gemini Helium aims to undercut rivals OpenAI and Anthropic with faster, cheaper AI coding support",
     "section": "models",
     "tags": [
       "Google",
-      "AI models",
+      "AI",
       "Gemini Helium",
-      "machine learning"
+      "coding costs"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
-      "alt": "Introducing Gemini Helium",
-      "credit": "Google"
+      "url": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+      "alt": "Google launches Gemini Helium AI model that can cut coding costs",
+      "credit": "CNBC"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Introducing Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source": "Google"
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "source": "CNBC"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-20T10:06:03.412Z",
-    "updatedAt": "2026-12-20T10:06:03.412Z",
+    "createdAt": "2026-12-20T10:06:03.329Z",
+    "updatedAt": "2026-12-20T10:06:03.329Z",
     "publishedAt": null,
     "readingTime": 1
   },
