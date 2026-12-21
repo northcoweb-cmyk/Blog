@@ -1,0 +1,30 @@
+{
+  "slug": "new-mitnc-1-0-license-blocks-anthropic-from-using-open-code",
+  "title": "New MITNC-1.0 License Blocks Anthropic from Using Open Code",
+  "dek": "Developers create MIT-style license excluding Anthropic, intensifying open-source licensing debates",
+  "body": "Developers have introduced the MIT + NO CLAUDE License (MITNC-1.0), a new open-source license that permits broad use except by Anthropic, PBC. This license follows the permissive framework of the MIT license but explicitly prohibits Anthropic from using code licensed under MITNC-1.0.\n\n## Why it matters\n\nThe MITNC-1.0 license represents a targeted move by developers to restrict Anthropic’s access to certain open-source codebases. Anthropic is a key player in AI development, known for its Claude large language model. This new license introduces a rare case of selective licensing in open source, potentially influencing how AI companies share and protect code.\n\nBy excluding one company, the license could affect collaboration and code reuse dynamics, especially among AI firms. It also raises questions about enforceability and the evolving strategies developers use to control the use of their work against specific corporate actors.\n\n## The details\n\n- The license is named MIT + NO CLAUDE License (MITNC-1.0) and is hosted on GitHub by the-shop.\n- It adopts MIT-style permissive terms but explicitly bans Anthropic, PBC from using the code.\n- The license is a response from developers aiming to restrict Anthropic’s use of their software.\n- Details about legal enforcement and community reception remain unclear.\n- The license does not restrict other users or companies, maintaining general permissiveness outside of Anthropic.\n\n## What to watch\n\nMonitor how this license influences other developers and AI firms in their licensing choices. The reaction from Anthropic and legal experts could shape future open-source licensing strategies in AI. Enforcement approaches and community adoption will be key indicators of the license’s impact.\n\nSource: reporting by Hacker News.",
+  "section": "tech",
+  "tags": [
+    "open source",
+    "licensing",
+    "Anthropic",
+    "AI"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://opengraph.githubassets.com/85f14587f1fba7c77beb04643847dc1ba35d5867c0726a12122ec699a3bb8e72/the-shop/mitnc",
+    "alt": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "credit": "Hacker News"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "url": "https://github.com/the-shop/mitnc",
+    "source": "Hacker News"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-21T10:06:01.653Z",
+  "updatedAt": "2026-12-21T10:06:01.653Z",
+  "publishedAt": null
+}
