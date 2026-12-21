@@ -1,0 +1,30 @@
+{
+  "slug": "us-senate-approves-stricter-chip-export-controls-targeting-china",
+  "title": "US Senate Approves Stricter Chip Export Controls Targeting China",
+  "dek": "Bill now moves to the House as restrictions on chip technology exports advance",
+  "body": "The US Senate has passed new legislation imposing tighter export controls on advanced semiconductor technology destined for China. The bill aims to limit China’s access to high-performance chips and related manufacturing equipment. The House of Representatives is expected to consider the bill on Monday.\n\n## Why it matters\n\nThe new controls target key players in the semiconductor supply chain, including companies like Nvidia, AMD, and Broadcom, which are significant suppliers of AI-related chips. Restricting exports could impact these companies' revenues and market strategies, given China’s role as a major consumer of advanced chips. The move also reflects ongoing US efforts to curb China’s technological advancements amid broader geopolitical and trade tensions.\n\n## The details\n\n- The Senate passed legislation to tighten export restrictions on advanced chips and chipmaking equipment to China.\n- The bill focuses on preventing China from obtaining semiconductors used in artificial intelligence and other high-tech applications.\n- Nvidia, AMD, and Broadcom are among the industry leaders most directly affected by these controls.\n- The House is scheduled to take up the bill on Monday, with the timeline for final enactment still uncertain.\n- Specific technical thresholds for the chips and equipment covered by the restrictions have not been detailed in available reports.\n\n## What to watch\n\nMonitor the House’s response and whether it adopts the Senate’s version or modifies the bill. The exact scope of the export controls and their enforcement mechanisms will be critical for semiconductor companies and global supply chains. Additionally, watch for responses from China and potential retaliatory measures that could affect international trade relations.\n\nSource: reporting by TechCrunch.",
+  "section": "policy",
+  "tags": [
+    "chip export controls",
+    "US Senate",
+    "China",
+    "semiconductors"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+    "alt": "US Senate passes new chip export controls",
+    "credit": "TechCrunch"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "US Senate passes new chip export controls",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "source": "TechCrunch"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-21T10:06:01.063Z",
+  "updatedAt": "2026-12-21T10:06:01.063Z",
+  "publishedAt": null
+}
