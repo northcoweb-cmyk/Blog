@@ -1,0 +1,30 @@
+{
+  "slug": "openai-launches-voyager-to-deliver-tailored-ai-solutions-for-enterprises",
+  "title": "OpenAI launches Voyager to deliver tailored AI solutions for enterprises",
+  "dek": "Voyager offers invite-only access to next-gen AI tools for companies and researchers",
+  "body": "OpenAI has introduced Voyager, an invite-only program designed to provide companies and researchers with access to advanced AI capabilities. The program aims to support the development of customized AI solutions that address complex, longstanding problems and enable results previously considered unattainable.\n\n## Why it matters\nVoyager positions OpenAI to deepen its engagement with enterprise clients by offering bespoke AI tools. This move could accelerate adoption of AI in sectors requiring tailored solutions, potentially expanding OpenAI’s commercial footprint. It also signals increased competition in the enterprise AI space, where firms seek differentiated products beyond general-purpose models.\n\n## The details\n- Voyager is an invite-only program targeting companies and researchers.\n- It focuses on delivering next-generation AI capabilities to solve difficult problems.\n- The initiative aims to enable users to achieve results that were previously impossible.\n- OpenAI has not disclosed pricing, participant numbers, or specific use cases yet.\n- The program complements OpenAI’s existing suite of AI products by emphasizing customization and advanced problem-solving.\n\n## What to watch\nOpenAI’s rollout of Voyager will be closely monitored for the types of enterprises it attracts and the solutions developed. Pricing and scalability of the program remain unknown and will influence its market impact. Additionally, regulatory scrutiny around AI customization and deployment could shape Voyager’s adoption.\n\nSource: reporting by OpenAI.",
+  "section": "models",
+  "tags": [
+    "OpenAI",
+    "enterprise AI",
+    "Voyager",
+    "AI development"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+    "alt": "Introducing OpenAI Voyager",
+    "credit": "OpenAI"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-22T10:06:11.406Z",
+  "updatedAt": "2026-12-22T10:06:11.406Z",
+  "publishedAt": null
+}
