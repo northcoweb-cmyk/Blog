@@ -1,31 +1,31 @@
 [
   {
-    "slug": "anthropic-releases-claude-opus-5-6-and-sonnet-5-6-with-enhanced-safeguards",
-    "title": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 with Enhanced Safeguards",
-    "dek": "New AI models focus on document, coding, and design tasks, targeting small business users",
-    "section": "models",
+    "slug": "nvidia-commits-70-billion-to-ai-investments-in-2026",
+    "title": "Nvidia Commits $70 Billion to AI Investments in 2026",
+    "dek": "The chipmaker's funding spree cements its role as a key AI industry financier",
+    "section": "markets",
     "tags": [
-      "Anthropic",
-      "AI models",
-      "small business",
-      "safeguards"
+      "Nvidia",
+      "AI",
+      "Semiconductors",
+      "Investment"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://media.smallbiztrends.com/2026/12/news-article-anthropic-launches-opus-5-6-and-sonnet-5-6-with-new-safeguards-100x100.jpg",
-      "alt": "Anthropic launches Opus 5.6 and Sonnet 5.6 with new safeguards",
-      "credit": "Small Business Trends"
+      "url": "https://image.cnbcfm.com/api/v1/image/108550290-1794503934728-gettyimages-2304264858-media-notitle261112_nppF3.jpeg?v=1794504001&w=1920&h=1080",
+      "alt": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "credit": "CNBC"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Anthropic launches Opus 5.6 and Sonnet 5.6 with new safeguards",
-      "url": "https://smallbiztrends.com/anthropic-launches-opus-5-6-and-sonnet-5-6-with-new-safeguards/",
-      "source": "Small Business Trends"
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "source": "CNBC"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-23T10:06:03.262Z",
-    "updatedAt": "2026-12-23T10:06:03.262Z",
+    "createdAt": "2026-12-23T10:06:03.112Z",
+    "updatedAt": "2026-12-23T10:06:03.112Z",
     "publishedAt": null,
     "readingTime": 1
   },
