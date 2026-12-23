@@ -1,5 +1,35 @@
 [
   {
+    "slug": "anthropic-releases-claude-opus-5-6-and-sonnet-5-6-with-enhanced-safeguards",
+    "title": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 with Enhanced Safeguards",
+    "dek": "New AI models focus on document, coding, and design tasks, targeting small business users",
+    "section": "models",
+    "tags": [
+      "Anthropic",
+      "AI models",
+      "small business",
+      "safeguards"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://media.smallbiztrends.com/2026/12/news-article-anthropic-launches-opus-5-6-and-sonnet-5-6-with-new-safeguards-100x100.jpg",
+      "alt": "Anthropic launches Opus 5.6 and Sonnet 5.6 with new safeguards",
+      "credit": "Small Business Trends"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Anthropic launches Opus 5.6 and Sonnet 5.6 with new safeguards",
+      "url": "https://smallbiztrends.com/anthropic-launches-opus-5-6-and-sonnet-5-6-with-new-safeguards/",
+      "source": "Small Business Trends"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-23T10:06:03.262Z",
+    "updatedAt": "2026-12-23T10:06:03.262Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-enhanced-coding-and-reaso",
     "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 with Enhanced Coding and Reasoning",
     "dek": "New AI models improve agentic coding, spatial reasoning, and cost efficiency at existing prices.",
