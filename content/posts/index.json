@@ -1,31 +1,31 @@
 [
   {
-    "slug": "openai-urges-us-to-create-federal-ai-oversight-agency",
-    "title": "OpenAI Urges US to Create Federal AI Oversight Agency",
-    "dek": "Sam Altman proposes a regulator for powerful AI models to ensure safety and impose intelligence limits",
-    "section": "policy",
+    "slug": "mathematicians-demand-boycott-of-anthropic-researcher-over-questioned-proofs",
+    "title": "Mathematicians Demand Boycott of Anthropic Researcher Over Questioned Proofs",
+    "dek": "Anthropic’s Levent Alpöge faces backlash for submitting millions of lines of disputed Lean code",
+    "section": "ai",
     "tags": [
-      "OpenAI",
-      "AI regulation",
-      "Sam Altman",
-      "federal oversight"
+      "Anthropic",
+      "AI research",
+      "math proofs",
+      "Lean code"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-      "alt": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/condemn_anti_science_math.jpg",
+      "alt": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
       "credit": "The Decoder"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
       "source": "The Decoder"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-24T10:06:07.258Z",
-    "updatedAt": "2026-12-24T10:06:07.258Z",
+    "createdAt": "2026-12-24T10:06:08.764Z",
+    "updatedAt": "2026-12-24T10:06:08.764Z",
     "publishedAt": null,
     "readingTime": 1
   },

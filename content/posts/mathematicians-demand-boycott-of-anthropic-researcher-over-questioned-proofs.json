@@ -1,0 +1,30 @@
+{
+  "slug": "mathematicians-demand-boycott-of-anthropic-researcher-over-questioned-proofs",
+  "title": "Mathematicians Demand Boycott of Anthropic Researcher Over Questioned Proofs",
+  "dek": "Anthropic’s Levent Alpöge faces backlash for submitting millions of lines of disputed Lean code",
+  "body": "Anthropic researcher Levent Alpöge is under fire from the mathematics community after an open letter signed by 547 mathematicians called for a boycott. They accuse Alpöge of submitting 14.58 million lines of Lean code,code written in a formal proof verification language—claimed as proofs for major problems like the abc conjecture and the extended Riemann hypothesis. The letter dismisses these submissions as \"Leanslop,\" suggesting deliberate obfuscation rather than genuine mathematical breakthroughs.\n\n## Why it matters\n\nThis dispute highlights tensions in the intersection of AI, formal verification, and high-profile mathematical problems. Anthropic and OpenAI are competing to apply AI to complex mathematical proofs, where credibility and rigor are crucial. Millions of dollars are at stake in research funding and reputation as companies race to demonstrate AI’s capability in advancing foundational science.\n\nThe controversy also raises questions about the verification of AI-assisted proofs. Lean, a proof assistant, is designed to formalize and check mathematical arguments, but the sheer volume and opacity of Alpöge’s code have sparked skepticism. If the proofs are invalid or unverifiable, it could undermine confidence in AI’s role in mathematical research.\n\n## The details\n\n- Levent Alpöge is an Anthropic researcher submitting Lean code intended as proofs for the abc conjecture, the extended Riemann hypothesis, and other significant unsolved problems.\n- The submitted code totals 14.58 million lines, which mathematicians claim is deliberately obfuscated and unhelpful.\n- The open letter calling for a boycott has 547 signatories from the mathematics community.\n- The term \"Leanslop\" is used to describe the submissions, implying low-quality or misleading formalizations.\n- The dispute reflects broader competition between Anthropic and OpenAI in applying AI to formal mathematics.\n- The financial details behind the project or Alpöge’s funding have not been disclosed.\n\n## What to watch\n\nHow Anthropic responds will be critical for its credibility in AI-driven mathematical research. Independent verification or refutation of Alpöge’s proofs could clarify the situation. The incident may prompt the wider community to develop standards for evaluating AI-generated formal proofs, influencing future investments and collaborations in this space.\n\nSource: reporting by The Decoder.",
+  "section": "ai",
+  "tags": [
+    "Anthropic",
+    "AI research",
+    "math proofs",
+    "Lean code"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/condemn_anti_science_math.jpg",
+    "alt": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+    "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-24T10:06:08.764Z",
+  "updatedAt": "2026-12-24T10:06:08.764Z",
+  "publishedAt": null
+}
