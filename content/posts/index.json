@@ -1,5 +1,35 @@
 [
   {
+    "slug": "openai-urges-us-to-create-federal-ai-oversight-agency",
+    "title": "OpenAI Urges US to Create Federal AI Oversight Agency",
+    "dek": "Sam Altman proposes a regulator for powerful AI models to ensure safety and impose intelligence limits",
+    "section": "policy",
+    "tags": [
+      "OpenAI",
+      "AI regulation",
+      "Sam Altman",
+      "federal oversight"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+      "alt": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "credit": "The Decoder"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "source": "The Decoder"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-24T10:06:07.258Z",
+    "updatedAt": "2026-12-24T10:06:07.258Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "nvidia-commits-70-billion-to-ai-investments-in-2026",
     "title": "Nvidia Commits $70 Billion to AI Investments in 2026",
     "dek": "The chipmaker's funding spree cements its role as a key AI industry financier",

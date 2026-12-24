@@ -1,0 +1,30 @@
+{
+  "slug": "openai-urges-us-to-create-federal-ai-oversight-agency",
+  "title": "OpenAI Urges US to Create Federal AI Oversight Agency",
+  "dek": "Sam Altman proposes a regulator for powerful AI models to ensure safety and impose intelligence limits",
+  "body": "OpenAI CEO Sam Altman is advocating for the US government to establish a federal agency tasked with overseeing the development and deployment of the world’s most powerful artificial intelligence systems. This agency would focus on a small number of companies whose AI models have the potential to cause catastrophic harm. Altman also supports imposing limits on AI systems’ intelligence relative to human capabilities.\n\n## Why it matters\n\nOpenAI’s call for federal oversight marks a significant shift in the company’s stance on AI governance, reflecting growing concerns about unchecked AI development. The creation of such an agency would centralize regulatory authority, potentially affecting major AI developers and shaping industry standards. It also signals an increasing willingness from leading AI firms to submit to external safety evaluations amid rising public and governmental scrutiny.\n\n## The details\n\n- Sam Altman, CEO of OpenAI, is publicly supporting a federal agency dedicated to regulating powerful AI systems.\n- The agency’s scope would be limited to companies whose AI models could cause catastrophic harm.\n- Companies would be required to prove their AI models are safe before deployment.\n- Altman envisions long-term limits on how intelligent AI can become compared to humans.\n- The proposal does not specify the agency’s structure, enforcement powers, or timeline for establishment.\n\n## What to watch\n\nThe US government’s response to OpenAI’s proposal will be critical, including which lawmakers and agencies engage with the idea. Industry reaction from other AI developers and tech companies will also shape the feasibility and design of such a regulator. Finally, details on how safety would be assessed and enforced remain to be defined.\n\nSource: reporting by The Decoder.",
+  "section": "policy",
+  "tags": [
+    "OpenAI",
+    "AI regulation",
+    "Sam Altman",
+    "federal oversight"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+    "alt": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+    "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-24T10:06:07.258Z",
+  "updatedAt": "2026-12-24T10:06:07.258Z",
+  "publishedAt": null
+}
