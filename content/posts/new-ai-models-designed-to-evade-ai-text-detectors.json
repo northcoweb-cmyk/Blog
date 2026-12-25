@@ -1,0 +1,30 @@
+{
+  "slug": "new-ai-models-designed-to-evade-ai-text-detectors",
+  "title": "New AI Models Designed to Evade AI Text Detectors",
+  "dek": "Slashy Labs and EcoGPT develop AI tools to rewrite or detect AI-generated text",
+  "body": "Slashy Labs and EcoGPT have introduced three new AI models aimed at challenging current AI text detection tools. Two models focus on rewriting AI-generated text so it appears human-written, while the third model is designed to detect such rewrites. EcoGPT is operating on both fronts, developing tools to evade and detect AI-generated content.\n\n## Why it matters\nThese developments escalate the ongoing competition between AI text generation and detection technologies. Companies providing AI writing tools and detection services face pressure to improve accuracy and reliability amid attempts to bypass safeguards. The success rates claimed by Slashy Labs and EcoGPT have not been independently verified, raising questions about the effectiveness of these new models. The outcome may influence content authenticity verification in journalism, education, and online platforms.\n\n## The details\n- Slashy Labs and EcoGPT released three AI models targeting AI text detection.\n- Two models rewrite AI-generated text to resemble human writing.\n- One model attempts to detect these rewritten texts.\n- EcoGPT is developing technologies for both evasion and detection.\n- No independent confirmation of the models’ success rates is available.\n\n## What to watch\nWatch for independent testing results that confirm or challenge the effectiveness of these new models. The response from AI detection companies and content platforms will indicate how this development impacts AI content regulation and trust. Regulatory and ethical discussions may intensify as these tools become more accessible.\n\nSource: reporting by The Decoder.",
+  "section": "ai",
+  "tags": [
+    "AI writing",
+    "text detection",
+    "Slashy Labs",
+    "EcoGPT"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+    "alt": "New text models aim to fool AI detectors into thinking a human wrote the text",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+    "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-25T10:05:59.556Z",
+  "updatedAt": "2026-12-25T10:05:59.556Z",
+  "publishedAt": null
+}
