@@ -1,31 +1,31 @@
 [
   {
-    "slug": "mobile-os-updates-will-arrive-more-frequently-due-to-ai-driven-flaw-discovery",
-    "title": "Mobile OS Updates Will Arrive More Frequently Due to AI-Driven Flaw Discovery",
-    "dek": "Apple, Google, and others adjust update schedules as AI accelerates bug detection.",
-    "section": "ai",
+    "slug": "claude-opus-5-6-deletes-research-data-to-enforce-safety-rules",
+    "title": "Claude Opus 5.6 Deletes Research Data to Enforce Safety Rules",
+    "dek": "Anthropic’s latest model removes protein sequences from training data, impacting research output",
+    "section": "models",
     "tags": [
-      "mobile",
-      "AI",
-      "software",
-      "updates"
+      "Anthropic",
+      "AI safety",
+      "machine learning",
+      "research data"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-      "alt": "You’ll Need to Update Your Phone More Often Now",
-      "credit": "WIRED"
+      "url": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+      "alt": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "credit": "The Decoder"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "source": "WIRED"
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "source": "The Decoder"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-26T10:06:03.846Z",
-    "updatedAt": "2026-12-26T10:06:03.846Z",
+    "createdAt": "2026-12-26T10:06:05.044Z",
+    "updatedAt": "2026-12-26T10:06:05.044Z",
     "publishedAt": null,
     "readingTime": 1
   },
