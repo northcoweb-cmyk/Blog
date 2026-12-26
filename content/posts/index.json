@@ -1,5 +1,35 @@
 [
   {
+    "slug": "mobile-os-updates-will-arrive-more-frequently-due-to-ai-driven-flaw-discovery",
+    "title": "Mobile OS Updates Will Arrive More Frequently Due to AI-Driven Flaw Discovery",
+    "dek": "Apple, Google, and others adjust update schedules as AI accelerates bug detection.",
+    "section": "ai",
+    "tags": [
+      "mobile",
+      "AI",
+      "software",
+      "updates"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
+      "alt": "You’ll Need to Update Your Phone More Often Now",
+      "credit": "WIRED"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "WIRED"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-26T10:06:03.846Z",
+    "updatedAt": "2026-12-26T10:06:03.846Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "google-deepmind-benchmark-finds-ai-agents-fail-nearly-30-of-tasks",
     "title": "Google Deepmind Benchmark Finds AI Agents Fail Nearly 30% of Tasks",
     "dek": "GPT-6 Astra leads with 70% success on everyday tasks across 35 apps",
