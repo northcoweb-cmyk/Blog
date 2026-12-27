@@ -1,31 +1,31 @@
 [
   {
-    "slug": "tencent-launches-hy4-1-flash-claims-cost-effective-rival-to-deepseek",
-    "title": "Tencent Launches Hy4.1 Flash, Claims Cost-Effective Rival to Deepseek",
-    "dek": "Tencent introduces Hy4.1 Flash, an open-weight AI model targeting office productivity tasks.",
+    "slug": "pangram-s-ai-detector-fails-to-reliably-identify-ai-generated-text",
+    "title": "Pangram’s AI Detector Fails to Reliably Identify AI-Generated Text",
+    "dek": "Tests reveal Pangram’s AI detection tool often misclassifies human and AI content.",
     "section": "ai",
     "tags": [
-      "Tencent",
-      "AI",
-      "Office Productivity",
-      "Machine Learning"
+      "AI detection",
+      "Pangram",
+      "ChatGPT",
+      "content verification"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
-      "alt": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+      "alt": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
       "credit": "The Decoder"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
       "source": "The Decoder"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-27T10:06:02.844Z",
-    "updatedAt": "2026-12-27T10:06:02.844Z",
+    "createdAt": "2026-12-27T10:06:03.422Z",
+    "updatedAt": "2026-12-27T10:06:03.422Z",
     "publishedAt": null,
     "readingTime": 1
   },

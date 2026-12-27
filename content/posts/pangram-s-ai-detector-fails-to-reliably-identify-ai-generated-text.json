@@ -1,0 +1,30 @@
+{
+  "slug": "pangram-s-ai-detector-fails-to-reliably-identify-ai-generated-text",
+  "title": "Pangram’s AI Detector Fails to Reliably Identify AI-Generated Text",
+  "dek": "Tests reveal Pangram’s AI detection tool often misclassifies human and AI content.",
+  "body": "Pangram’s AI detection tool is less reliable than many users assume, according to tests by Adam Conway, editor at XDA Developers. Over several weeks, Conway found that Pangram flagged text he dictated into Apple Voice Memos as 100% AI-generated, even after manual edits. Conversely, ChatGPT-generated text styled to mimic human writing escaped detection, passing as human content.\n\n## Why it matters\nPangram’s tool is used by schools, news organizations, and others to determine whether text was created by AI. Overreliance on Pangram’s percentage scores risks mislabeling human-written content as AI-generated and vice versa, potentially affecting academic integrity, journalistic standards, and content moderation. Such misclassifications could lead to unwarranted penalties or misinformation about authorship.\n\n## The details\n- Adam Conway tested Pangram’s AI detector over several weeks.\n- Text dictated into Apple Voice Memos and then edited manually was rated as 100% AI-generated.\n- ChatGPT-generated text, written in the style of the year 2001, was classified as human-written.\n- Pangram provides percentage scores indicating likelihood of AI authorship, but these scores are not consistently accurate.\n- The exact methodology Pangram uses for detection is not detailed in the available information.\n\n## What to watch\nUsers relying on Pangram for AI detection should verify its results with additional tools or human review. Developers and organizations need clearer standards and transparency in AI detection methods to avoid misclassification. Further independent testing of Pangram and similar tools will be critical to assess their reliability.\n\nSource: reporting by The Decoder.",
+  "section": "ai",
+  "tags": [
+    "AI detection",
+    "Pangram",
+    "ChatGPT",
+    "content verification"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+    "alt": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+    "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-27T10:06:03.422Z",
+  "updatedAt": "2026-12-27T10:06:03.422Z",
+  "publishedAt": null
+}
