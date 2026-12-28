@@ -1,5 +1,35 @@
 [
   {
+    "slug": "the-most-dangerous-people-on-the-internet-in-2026",
+    "title": "The Most Dangerous People on the Internet in 2026",
+    "dek": "Key actors shaping online threats from AI leaders to state-backed hackers",
+    "section": "ai",
+    "tags": [
+      "cybersecurity",
+      "AI",
+      "hackers",
+      "internet"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
+      "alt": "The Most Dangerous People on the Internet in 2026",
+      "credit": "WIRED"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "source": "WIRED"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-28T10:06:01.935Z",
+    "updatedAt": "2026-12-28T10:06:01.935Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "pangram-s-ai-detector-fails-to-reliably-identify-ai-generated-text",
     "title": "Pangram’s AI Detector Fails to Reliably Identify AI-Generated Text",
     "dek": "Tests reveal Pangram’s AI detection tool often misclassifies human and AI content.",
