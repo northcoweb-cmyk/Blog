@@ -1,31 +1,31 @@
 [
   {
-    "slug": "major-ai-driven-cyberattacks-disrupt-us-utilities-and-consumer-devices-in-2026",
-    "title": "Major AI-Driven Cyberattacks Disrupt US Utilities and Consumer Devices in 2026",
-    "dek": "A series of AI-powered hacks target US water systems and connected appliances, raising security alarms.",
+    "slug": "anthropic-halts-data-collection-test-in-claude-desktop-after-user-report",
+    "title": "Anthropic Halts Data Collection Test in Claude Desktop After User Report",
+    "dek": "The AI startup suspends ‘Umber Finch’ module amid accusations of undisclosed tracking",
     "section": "ai",
     "tags": [
-      "cybersecurity",
-      "AI",
-      "utilities",
-      "IoT"
+      "Anthropic",
+      "Claude",
+      "data privacy",
+      "AI apps"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
-      "alt": "The Worst Hacks of 2026",
-      "credit": "WIRED"
+      "url": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+      "alt": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "credit": "The Decoder"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "The Worst Hacks of 2026",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "source": "WIRED"
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "source": "The Decoder"
     },
     "aiAssisted": true,
-    "createdAt": "2026-12-29T10:05:58.473Z",
-    "updatedAt": "2026-12-29T10:05:58.473Z",
+    "createdAt": "2026-12-29T10:05:59.423Z",
+    "updatedAt": "2026-12-29T10:05:59.423Z",
     "publishedAt": null,
     "readingTime": 1
   },

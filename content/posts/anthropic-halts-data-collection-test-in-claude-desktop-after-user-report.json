@@ -1,0 +1,30 @@
+{
+  "slug": "anthropic-halts-data-collection-test-in-claude-desktop-after-user-report",
+  "title": "Anthropic Halts Data Collection Test in Claude Desktop After User Report",
+  "dek": "The AI startup suspends ‘Umber Finch’ module amid accusations of undisclosed tracking",
+  "body": "Anthropic has stopped a device verification test in its Claude Desktop application after a user discovered a module named “Umber Finch” running extensive system queries and monitoring keyboard and mouse activity. The test aimed to identify fraudulent accounts but did not access user conversations, according to Anthropic’s Addy Osmani.\n\n## Why it matters\n\nAnthropic is competing in the AI assistant market where user trust is critical, especially around data privacy. The discovery of a hidden data collection module risks damaging its reputation and could attract regulatory scrutiny. Competitors like OpenAI and Google emphasize transparency in data handling, and any misstep could affect Anthropic’s ability to attract enterprise customers concerned with compliance.\n\n## The details\n\n- The module “Umber Finch” ran 153 system queries during a device verification test.\n- It tracked keyboard and mouse activity but did not read user chats.\n- The test’s stated purpose was to detect account farms—fake or automated accounts.\n- The test was shut down after a user report brought the activity to light.\n- Addy Osmani, an Anthropic representative, confirmed the module’s intent but did not disclose further technical details.\n- The extent of user notification or consent for this data collection is currently unclear.\n\n## What to watch\n\nAnthropic’s next steps on transparency and user communication will be critical to restoring trust. Regulators may take an interest if the module collected data without explicit consent. Watch for any official updates from Anthropic clarifying data practices and whether this incident prompts broader industry discussions on AI app telemetry.\n\nSource: reporting by The Decoder.",
+  "section": "ai",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "data privacy",
+    "AI apps"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+    "alt": "Anthropic faces criticism over hidden data collection in Claude apps",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+    "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-29T10:05:59.423Z",
+  "updatedAt": "2026-12-29T10:05:59.423Z",
+  "publishedAt": null
+}
