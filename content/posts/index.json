@@ -1,5 +1,35 @@
 [
   {
+    "slug": "major-ai-driven-cyberattacks-disrupt-us-utilities-and-consumer-devices-in-2026",
+    "title": "Major AI-Driven Cyberattacks Disrupt US Utilities and Consumer Devices in 2026",
+    "dek": "A series of AI-powered hacks target US water systems and connected appliances, raising security alarms.",
+    "section": "ai",
+    "tags": [
+      "cybersecurity",
+      "AI",
+      "utilities",
+      "IoT"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+      "alt": "The Worst Hacks of 2026",
+      "credit": "WIRED"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "The Worst Hacks of 2026",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "source": "WIRED"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-29T10:05:58.473Z",
+    "updatedAt": "2026-12-29T10:05:58.473Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "trump-warns-us-chip-export-controls-could-trigger-war-and-taiwan-attack",
     "title": "Trump Warns US Chip Export Controls Could Trigger War and Taiwan Attack",
     "dek": "Former president opposes Export Controls Modernization Act over China-Taiwan risks",

@@ -1,0 +1,30 @@
+{
+  "slug": "major-ai-driven-cyberattacks-disrupt-us-utilities-and-consumer-devices-in-2026",
+  "title": "Major AI-Driven Cyberattacks Disrupt US Utilities and Consumer Devices in 2026",
+  "dek": "A series of AI-powered hacks target US water systems and connected appliances, raising security alarms.",
+  "body": "In 2026, multiple cyberattacks have exploited AI capabilities to breach critical infrastructure and consumer devices. US water utilities experienced significant intrusions, while smart home appliances like refrigerators were compromised by secret AI agents.\n\n## Why it matters\nThese attacks highlight growing vulnerabilities in both public utilities and the Internet of Things (IoT). Disruptions to water services threaten public health and safety, while hacks of everyday devices increase risks of data theft and broader network infiltration. The use of AI to automate and conceal these breaches complicates detection and response efforts.\n\n## The details\n- US water utilities were targeted by cyber intrusions involving AI-driven tactics.\n- Secret AI agents were deployed to breach smart refrigerators and potentially other connected appliances.\n- The attacks illustrate an escalation in the sophistication of cyber threats using AI.\n- The full scope of affected systems and the actors behind these hacks remain unclear.\n\n## What to watch\nRegulators and utility operators will need to accelerate AI-specific cybersecurity measures to defend critical infrastructure. The incident underscores the urgency for manufacturers to harden IoT devices against AI-enabled attacks. Monitoring evolving AI threat vectors will be critical for security teams in 2026 and beyond.\n\nSource: reporting by WIRED.",
+  "section": "ai",
+  "tags": [
+    "cybersecurity",
+    "AI",
+    "utilities",
+    "IoT"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+    "alt": "The Worst Hacks of 2026",
+    "credit": "WIRED"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "The Worst Hacks of 2026",
+    "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "source": "WIRED"
+  },
+  "aiAssisted": true,
+  "createdAt": "2026-12-29T10:05:58.473Z",
+  "updatedAt": "2026-12-29T10:05:58.473Z",
+  "publishedAt": null
+}
