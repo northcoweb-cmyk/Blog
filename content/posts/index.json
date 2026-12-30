@@ -1,5 +1,35 @@
 [
   {
+    "slug": "google-unveils-60-ai-products-and-features-in-2026",
+    "title": "Google Unveils 60 AI Products and Features in 2026",
+    "dek": "Google details a broad slate of AI launches including Gemini 4, Gemini Omni, and Pixel 11",
+    "section": "models",
+    "tags": [
+      "Google",
+      "AI",
+      "Product Launches",
+      "Tech"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+      "alt": "60 of our biggest announcements in 2026",
+      "credit": "Google"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-30T10:06:03.535Z",
+    "updatedAt": "2026-12-30T10:06:03.535Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "anthropic-halts-data-collection-test-in-claude-desktop-after-user-report",
     "title": "Anthropic Halts Data Collection Test in Claude Desktop After User Report",
     "dek": "The AI startup suspends ‘Umber Finch’ module amid accusations of undisclosed tracking",
