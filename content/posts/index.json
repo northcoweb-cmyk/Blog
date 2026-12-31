@@ -1,5 +1,35 @@
 [
   {
+    "slug": "anthropic-faces-class-action-over-claude-desktop-privacy-claims",
+    "title": "Anthropic Faces Class Action Over Claude Desktop Privacy Claims",
+    "dek": "Lawsuit alleges undisclosed PC scanning through Anthropic’s Claude Desktop app",
+    "section": "tech",
+    "tags": [
+      "Anthropic",
+      "Privacy",
+      "Lawsuit",
+      "AI"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://www.hallattorneys.com/social-image",
+      "alt": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "credit": "Hacker News"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "source": "Hacker News"
+    },
+    "aiAssisted": true,
+    "createdAt": "2026-12-31T10:05:57.126Z",
+    "updatedAt": "2026-12-31T10:05:57.126Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "meta-ai-chief-alexandr-wang-frames-ai-supremacy-comments-as-thought-experiment",
     "title": "Meta AI Chief Alexandr Wang Frames AI Supremacy Comments as Thought Experiment",
     "dek": "Wang’s remarks on AI replacing humans sparked debate; he says they explored worst-case outcomes.",
