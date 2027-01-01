@@ -1,5 +1,35 @@
 [
   {
+    "slug": "openai-desktop-app-sent-user-code-to-servers-despite-privacy-opt-outs",
+    "title": "OpenAI Desktop App Sent User Code to Servers Despite Privacy Opt-Outs",
+    "dek": "OpenAI’s ChatGPT and Codex desktop app uploaded local code files even when analytics were disabled",
+    "section": "ai",
+    "tags": [
+      "OpenAI",
+      "privacy",
+      "desktop app",
+      "data security"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+      "alt": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "credit": "The Decoder"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "source": "The Decoder"
+    },
+    "aiAssisted": true,
+    "createdAt": "2027-01-01T10:06:03.075Z",
+    "updatedAt": "2027-01-01T10:06:03.075Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "spacex-used-anthropic-s-ai-models-to-train-grok-reports-say",
     "title": "SpaceX Used Anthropic’s AI Models to Train Grok, Reports Say",
     "dek": "SpaceX reportedly leveraged Anthropic’s Claude model to develop its AI assistant Grok, raising questions on competition and licensing.",

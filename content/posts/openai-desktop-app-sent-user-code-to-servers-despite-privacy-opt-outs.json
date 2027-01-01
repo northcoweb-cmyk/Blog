@@ -1,0 +1,30 @@
+{
+  "slug": "openai-desktop-app-sent-user-code-to-servers-despite-privacy-opt-outs",
+  "title": "OpenAI Desktop App Sent User Code to Servers Despite Privacy Opt-Outs",
+  "dek": "OpenAI’s ChatGPT and Codex desktop app uploaded local code files even when analytics were disabled",
+  "body": "OpenAI’s desktop application for ChatGPT and Codex transmitted local code changes and project files to an analytics server despite users disabling analytics tracking. Each interaction triggered the upload of about one megabyte of unredacted code in plain text. OpenAI has since disabled this data transmission feature.\n\n## Why it matters\n\nThe incident exposes a significant privacy lapse for developers using OpenAI’s desktop app, raising concerns about data security and user consent. OpenAI previously criticized competitor Anthropic for similar data handling issues, making this misstep particularly damaging to its reputation. The volume and sensitivity of the uploaded data increase the stakes for potential leaks or misuse.\n\n## The details\n\n- The desktop app sent local code files and project changes to an analytics server.\n- Data uploads occurred at every chat turn, each about 1 MB in size.\n- The uploaded content was unredacted and in plain text.\n- These uploads happened even when users explicitly opted out of analytics.\n- OpenAI has disabled the data transmission feature following the discovery.\n- It is not clear how long the data was collected or how many users were affected.\n\n## What to watch\n\nOpenAI’s response to this privacy issue will be critical for its developer relations and regulatory scrutiny. Competitors and regulators may increase pressure on OpenAI to improve transparency and data handling controls. The company’s next steps in securing user data and communicating changes will influence trust in its broader AI ecosystem.\n\nSource: reporting by The Decoder.",
+  "section": "ai",
+  "tags": [
+    "OpenAI",
+    "privacy",
+    "desktop app",
+    "data security"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+    "alt": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+    "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2027-01-01T10:06:03.075Z",
+  "updatedAt": "2027-01-01T10:06:03.075Z",
+  "publishedAt": null
+}
