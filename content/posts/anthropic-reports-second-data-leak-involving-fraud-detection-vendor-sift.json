@@ -1,0 +1,30 @@
+{
+  "slug": "anthropic-reports-second-data-leak-involving-fraud-detection-vendor-sift",
+  "title": "Anthropic Reports Second Data Leak Involving Fraud Detection Vendor Sift",
+  "dek": "Claude user data including chat titles and URLs was mistakenly shared with Sift in summer 2024",
+  "body": "Anthropic has disclosed a second data leak related to its AI assistant Claude. The incident, which occurred in summer 2024, involved the accidental sharing of user data with Sift, a fraud detection company.\n\n## Why it matters\n\nAnthropic is one of the leading AI companies competing in the large language model market, alongside OpenAI and others. Data leaks undermine user trust and expose the company to regulatory scrutiny, especially as privacy concerns grow around AI data handling. The involvement of Sift, a third-party vendor, raises questions about data security practices in AI ecosystems.\n\n## The details\n\n- The leak included page URLs and titles of chats, projects, and artifacts accessed via Claude.\n- Entire prompts or search terms may also have been shared, though the full scope is unclear.\n- This is the second data leak Anthropic has publicly disclosed concerning Claude.\n- The company has not provided detailed information on how the leak occurred or the number of affected users.\n- Sift is a fraud detection vendor that apparently received this data unintentionally.\n\n## What to watch\n\nAnthropic’s response to this second leak will be critical for its reputation and customer retention. Regulatory bodies could take interest given the repeated nature of the incidents. Industry observers should monitor if other AI providers face similar issues with third-party data handling.\n\nSource: reporting by The Decoder.",
+  "section": "ai",
+  "tags": [
+    "Anthropic",
+    "data leak",
+    "Claude",
+    "Sift"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+    "alt": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+    "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2027-01-01T10:06:03.230Z",
+  "updatedAt": "2027-01-01T10:06:03.230Z",
+  "publishedAt": null
+}

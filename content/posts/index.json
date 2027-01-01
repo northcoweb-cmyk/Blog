@@ -1,31 +1,31 @@
 [
   {
-    "slug": "openai-desktop-app-sent-user-code-to-servers-despite-privacy-opt-outs",
-    "title": "OpenAI Desktop App Sent User Code to Servers Despite Privacy Opt-Outs",
-    "dek": "OpenAI’s ChatGPT and Codex desktop app uploaded local code files even when analytics were disabled",
+    "slug": "anthropic-reports-second-data-leak-involving-fraud-detection-vendor-sift",
+    "title": "Anthropic Reports Second Data Leak Involving Fraud Detection Vendor Sift",
+    "dek": "Claude user data including chat titles and URLs was mistakenly shared with Sift in summer 2024",
     "section": "ai",
     "tags": [
-      "OpenAI",
-      "privacy",
-      "desktop app",
-      "data security"
+      "Anthropic",
+      "data leak",
+      "Claude",
+      "Sift"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
-      "alt": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "url": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+      "alt": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
       "credit": "The Decoder"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
       "source": "The Decoder"
     },
     "aiAssisted": true,
-    "createdAt": "2027-01-01T10:06:03.075Z",
-    "updatedAt": "2027-01-01T10:06:03.075Z",
+    "createdAt": "2027-01-01T10:06:03.230Z",
+    "updatedAt": "2027-01-01T10:06:03.230Z",
     "publishedAt": null,
     "readingTime": 1
   },
