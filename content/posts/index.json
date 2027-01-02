@@ -1,5 +1,35 @@
 [
   {
+    "slug": "google-deepmind-researcher-rejects-ai-as-autonomous-threat",
+    "title": "Google Deepmind Researcher Rejects AI as Autonomous Threat",
+    "dek": "Sébastien Krier advocates engineering controls over speculative fears of AI autonomy",
+    "section": "ai",
+    "tags": [
+      "AI safety",
+      "Google Deepmind",
+      "AI control",
+      "risk management"
+    ],
+    "author": "Kelvane Club Desk",
+    "cover": {
+      "url": "https://the-decoder.com/wp-content/uploads/2027/01/ai_as_resource.jpg",
+      "alt": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "credit": "The Decoder"
+    },
+    "featured": false,
+    "status": "draft",
+    "sourceStory": {
+      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "source": "The Decoder"
+    },
+    "aiAssisted": true,
+    "createdAt": "2027-01-02T10:05:55.666Z",
+    "updatedAt": "2027-01-02T10:05:55.666Z",
+    "publishedAt": null,
+    "readingTime": 1
+  },
+  {
     "slug": "anthropic-reports-second-data-leak-involving-fraud-detection-vendor-sift",
     "title": "Anthropic Reports Second Data Leak Involving Fraud Detection Vendor Sift",
     "dek": "Claude user data including chat titles and URLs was mistakenly shared with Sift in summer 2024",

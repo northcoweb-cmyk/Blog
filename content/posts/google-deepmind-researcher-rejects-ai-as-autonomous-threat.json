@@ -1,0 +1,30 @@
+{
+  "slug": "google-deepmind-researcher-rejects-ai-as-autonomous-threat",
+  "title": "Google Deepmind Researcher Rejects AI as Autonomous Threat",
+  "dek": "Sébastien Krier advocates engineering controls over speculative fears of AI autonomy",
+  "body": "Google Deepmind researcher Sébastien Krier argues against the notion that AI systems are independent agents or rivals to humanity. Instead, he frames AI as a resource that humans can manage and control through established engineering methods. This perspective shifts the focus from trying to interpret AI's internal processes as a \"mind\" to applying practical safeguards.\n\n## Why it matters\n\nThe framing of AI as a controllable tool rather than an autonomous competitor affects how companies, regulators, and researchers approach AI safety. It suggests that risks from AI can be mitigated without speculative assumptions about AI intentions. This approach could influence regulatory frameworks and investment in AI risk management, potentially shaping the competitive dynamics among AI developers like Google Deepmind.\n\n## The details\n\n- Krier proposes managing AI risks by dividing system responsibilities, restricting access, and monitoring AI behavior.\n- He dismisses the idea of AI as a \"black box\" with an unknowable mind, advocating for transparent engineering controls.\n- The approach relies on familiar engineering principles rather than novel or speculative theories about AI consciousness or agency.\n- The argument came in a recent article by The Decoder, reflecting ongoing debates within AI research circles.\n\n## What to watch\n\nHow regulators and AI companies respond to this engineering-centric view of AI risk management will be important. It may lead to more standardized safety protocols and clearer accountability mechanisms. Observing Google Deepmind’s implementation of these principles could provide a practical model for the industry.\n\nSource: reporting by The Decoder.",
+  "section": "ai",
+  "tags": [
+    "AI safety",
+    "Google Deepmind",
+    "AI control",
+    "risk management"
+  ],
+  "author": "Kelvane Club Desk",
+  "cover": {
+    "url": "https://the-decoder.com/wp-content/uploads/2027/01/ai_as_resource.jpg",
+    "alt": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+    "credit": "The Decoder"
+  },
+  "featured": false,
+  "status": "draft",
+  "sourceStory": {
+    "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+    "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+    "source": "The Decoder"
+  },
+  "aiAssisted": true,
+  "createdAt": "2027-01-02T10:05:55.666Z",
+  "updatedAt": "2027-01-02T10:05:55.666Z",
+  "publishedAt": null
+}
