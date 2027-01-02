@@ -1,31 +1,31 @@
 [
   {
-    "slug": "google-deepmind-researcher-rejects-ai-as-autonomous-threat",
-    "title": "Google Deepmind Researcher Rejects AI as Autonomous Threat",
-    "dek": "Sébastien Krier advocates engineering controls over speculative fears of AI autonomy",
-    "section": "ai",
+    "slug": "spacexsi-debuts-grok-5-beta-closing-ai-model-gap-with-openai-and-anthropic",
+    "title": "SpaceXSI debuts Grok 5 beta, closing AI model gap with OpenAI and Anthropic",
+    "dek": "Grok 5 launches as SpaceXSI’s flagship AI for coding and engineering with notable improvements",
+    "section": "models",
     "tags": [
-      "AI safety",
-      "Google Deepmind",
-      "AI control",
-      "risk management"
+      "SpaceXSI",
+      "Grok 5",
+      "AI models",
+      "coding AI"
     ],
     "author": "Kelvane Club Desk",
     "cover": {
-      "url": "https://the-decoder.com/wp-content/uploads/2027/01/ai_as_resource.jpg",
-      "alt": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "url": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+      "alt": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
       "credit": "The Decoder"
     },
     "featured": false,
     "status": "draft",
     "sourceStory": {
-      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
-      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
       "source": "The Decoder"
     },
     "aiAssisted": true,
-    "createdAt": "2027-01-02T10:05:55.666Z",
-    "updatedAt": "2027-01-02T10:05:55.666Z",
+    "createdAt": "2027-01-02T10:05:56.321Z",
+    "updatedAt": "2027-01-02T10:05:56.321Z",
     "publishedAt": null,
     "readingTime": 1
   },
