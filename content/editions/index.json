@@ -1,5 +1,11 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Morning Edition",
+    "headline": "Used Claude? Anthropic Admits Your Chat Titles May Have Been Shared",
+    "count": 6
+  },
+  {
     "date": "2027-01-01",
     "title": "Morning Edition",
     "headline": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
